@@ -1,0 +1,23 @@
+export default function AboutHero() {
+  return (
+    <div className="text-center mb-20">
+      <div className="inline-flex items-center px-4 py-2 rounded-full bg-[#E9AD2C]/10 border border-[#E9AD2C]/20 mb-6" data-aos="fade-up">
+        <span className="text-[#E9AD2C] text-sm font-semibold">RBI Licensed NBFC</span>
+      </div>
+      <h1
+        className="bg-gradient-to-r from-[#0A1C36] via-[#E9AD2C] to-[#0A1C36] bg-clip-text text-transparent pb-5 text-4xl font-semibold md:text-5xl"
+        data-aos="fade-up"
+        data-aos-delay={100}
+      >
+        About Dhanam Investment and Finance
+      </h1>
+      <p
+        className="text-xl text-[#4A4A4A] max-w-3xl mx-auto leading-relaxed"
+        data-aos="fade-up"
+        data-aos-delay={200}
+      >
+        A growing NBFC with 37 branches across Tamil Nadu, specializing in Gold Loans and Loan Against Property with a portfolio of ₹100+ Crore.
+      </p>
+    </div>
+  );
+}

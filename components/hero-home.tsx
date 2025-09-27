@@ -1,64 +1,75 @@
-import VideoThumb from "@/public/images/hero-image-01.jpg";
-import ModalVideo from "@/components/modal-video";
+import FaviconImage from "@/public/images/logo.png";
+import VIdeoThumb from "@/public/images/hero-image-01.jpg";
 
 export default function HeroHome() {
   return (
-    <section>
+    <section className="relative">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         {/* Hero content */}
-        <div className="py-12 md:py-20">
-          {/* Section header */}
-          <div className="pb-12 text-center md:pb-20">
-            <h1
-              className="animate-[gradient_6s_linear_infinite] bg-[linear-gradient(to_right,var(--color-gray-200),var(--color-indigo-200),var(--color-gray-50),var(--color-indigo-300),var(--color-gray-200))] bg-[length:200%_auto] bg-clip-text pb-5 font-nacelle text-4xl font-semibold text-transparent md:text-5xl"
-              data-aos="fade-up"
-            >
-              AI-driven tools for product teams
-            </h1>
-            <div className="mx-auto max-w-3xl">
-              <p
-                className="mb-8 text-xl text-indigo-200/65"
-                data-aos="fade-up"
-                data-aos-delay={200}
-              >
-                Our landing page template works on all devices, so you only have
-                to set it up once, and get beautiful results forever.
-              </p>
-              <div className="mx-auto max-w-xs sm:flex sm:max-w-none sm:justify-center">
-                <div data-aos="fade-up" data-aos-delay={400}>
-                  <a
-                    className="btn group mb-4 w-full bg-linear-to-t from-indigo-600 to-indigo-500 bg-[length:100%_100%] bg-[bottom] text-white shadow-[inset_0px_1px_0px_0px_--theme(--color-white/.16)] hover:bg-[length:100%_150%] sm:mb-0 sm:w-auto"
-                    href="#0"
-                  >
-                    <span className="relative inline-flex items-center">
-                      Start Building
-                      <span className="ml-1 tracking-normal text-white/50 transition-transform group-hover:translate-x-0.5">
-                        -&gt;
-                      </span>
-                    </span>
-                  </a>
-                </div>
-                <div data-aos="fade-up" data-aos-delay={600}>
-                  <a
-                    className="btn relative w-full bg-linear-to-b from-gray-800 to-gray-800/60 bg-[length:100%_100%] bg-[bottom] text-gray-300 before:pointer-events-none before:absolute before:inset-0 before:rounded-[inherit] before:border before:border-transparent before:[background:linear-gradient(to_right,var(--color-gray-800),var(--color-gray-700),var(--color-gray-800))_border-box] before:[mask-composite:exclude_!important] before:[mask:linear-gradient(white_0_0)_padding-box,_linear-gradient(white_0_0)] hover:bg-[length:100%_150%] sm:ml-4 sm:w-auto"
-                    href="#0"
-                  >
-                    Schedule Demo
-                  </a>
-                </div>
-              </div>
-            </div>
+        {/*
+          ADJUSTMENT: Reduced the overall top/bottom padding 
+          to pull the content closer together on mobile.
+          The default py-8 md:py-12 is good, but let's be more aggressive
+          for the initial content view.
+        */}
+        <div className="py-6 md:py-12">
+          
+          {/* Company Logo */}
+          <div 
+            // ADJUSTMENT: Reduced bottom margin (mb-4 instead of mb-6)
+            className="mx-auto flex justify-center mb-4" 
+            data-aos="fade-up" 
+            data-aos-delay={100}
+          >
+            <img
+              src={FaviconImage.src}
+              alt="Dhanam Investment and Finance Logo"
+              // Keep the large sizes, but ensure responsiveness if needed.
+              // object-contain is correct to prevent cropping.
+              className="w-[600px] h-[420px] object-contain max-w-full h-auto" 
+            />
           </div>
 
-          <ModalVideo
-            thumb={VideoThumb}
-            thumbWidth={1104}
-            thumbHeight={576}
-            thumbAlt="Modal video thumbnail"
-            video="videos//video.mp4"
-            videoWidth={1920}
-            videoHeight={1080}
-          />
+          {/* Section header */}
+          {/* ADJUSTMENT: Reduced bottom margin (mb-3 instead of mb-4) */}
+          <div className="text-center mb-3">
+            <h1
+              className="animate-[gradient_6s_linear_infinite] bg-[linear-gradient(to_right,var(--color-deep-navy-blue),var(--color-rich-gold),var(--color-primary-text),var(--color-muted-slate-blue),var(--color-deep-navy-blue))] bg-[length:200%_auto] bg-clip-text font-nacelle text-3xl font-semibold text-transparent md:text-4xl lg:text-5xl"
+              data-aos="fade-up"
+              data-aos-delay={200}
+            >
+              Your Trusted Partner in Lending Excellence.
+            </h1>
+          </div>
+
+          {/* Tagline */}
+          {/* ADJUSTMENT: Reduced bottom margin (mb-4 instead of mb-6) */}
+          <div className="mx-auto max-w-3xl text-center mb-4">
+            <p
+              className="text-base text-[#4A4A4A] leading-relaxed md:text-lg"
+              data-aos="fade-up"
+              data-aos-delay={300}
+            >
+              Empowering your financial dreams with secure, transparent, and customer-centric lending solutions. Experience excellence in every transaction.
+            </p>
+          </div>
+
+          {/* Apply Now Button */}
+          <div className="flex justify-center">
+            <div data-aos="fade-up" data-aos-delay={400}>
+              <a
+                className="btn group inline-flex items-center bg-[linear-gradient(to_top,#E9AD2C,#E9AD2C_80%)] text-[#0A1C36] font-semibold px-8 py-3 text-base rounded-lg shadow-lg transition-all duration-300 hover:shadow-xl hover:scale-[1.02]"
+                href="#0"
+              >
+                <span className="relative inline-flex items-center">
+                  Apply Now{' '}
+                  <span className="ml-2 text-[#0A1C36]/80 transition-transform group-hover:translate-x-1">
+                    →
+                  </span>
+                </span>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>

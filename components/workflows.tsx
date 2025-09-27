@@ -1,7 +1,7 @@
 import Image from "next/image";
-import WorflowImg01 from "@/public/images/workflow-01.png";
-import WorflowImg02 from "@/public/images/workflow-02.png";
-import WorflowImg03 from "@/public/images/workflow-03.png";
+import WorflowImg01 from "@/public/images/Gold_loan.png";
+import WorflowImg02 from "@/public/images/LPA.png";
+import WorflowImg03 from "@/public/images/NDC.png";
 import Spotlight from "@/components/spotlight";
 
 export default function Workflows() {
@@ -11,31 +11,30 @@ export default function Workflows() {
         <div className="pb-12 md:pb-20">
           {/* Section header */}
           <div className="mx-auto max-w-3xl pb-12 text-center md:pb-20">
-            <div className="inline-flex items-center gap-3 pb-3 before:h-px before:w-8 before:bg-linear-to-r before:from-transparent before:to-indigo-200/50 after:h-px after:w-8 after:bg-linear-to-l after:from-transparent after:to-indigo-200/50">
-              <span className="inline-flex bg-linear-to-r from-indigo-500 to-indigo-200 bg-clip-text text-transparent">
-                Tailored Workflows
+            <div className="inline-flex items-center gap-3 pb-3 before:h-px before:w-8 before:bg-[linear-gradient(to_right,transparent,#708090_50%)] after:h-px after:w-8 after:bg-[linear-gradient(to_left,transparent,#708090_50%)]">
+              <span className="inline-flex bg-[linear-gradient(to_right,#E9AD2C,#708090)] bg-clip-text text-transparent">
+                Our Services
               </span>
             </div>
-            <h2 className="animate-[gradient_6s_linear_infinite] bg-[linear-gradient(to_right,var(--color-gray-200),var(--color-indigo-200),var(--color-gray-50),var(--color-indigo-300),var(--color-gray-200))] bg-[length:200%_auto] bg-clip-text pb-4 font-nacelle text-3xl font-semibold text-transparent md:text-4xl">
-              Map your product journey
+            <h2 className="animate-[gradient_6s_linear_infinite] bg-[linear-gradient(to_right,#0A1C36,#E9AD2C,#0A1C36,#708090,#0A1C36)] bg-[length:200%_auto] bg-clip-text pb-4 font-nacelle text-3xl font-semibold text-transparent md:text-4xl">
+              Core Financial Solutions.
             </h2>
-            <p className="text-lg text-indigo-200/65">
-              Simple and elegant interface to start collaborating with your team
-              in minutes. It seamlessly integrates with your code and your
-              favorite programming languages.
+            <p className="text-lg text-[#4A4A4A]">
+              Optimize your capital structure with our essential lending and investment instruments.
+              We deliver the clarity and resources required for decisive financial action.
             </p>
           </div>
           {/* Spotlight items */}
           <Spotlight className="group mx-auto grid max-w-sm items-start gap-6 lg:max-w-none lg:grid-cols-3">
             {/* Card 1 */}
             <a
-              className="group/card relative h-full overflow-hidden rounded-2xl bg-gray-800 p-px before:pointer-events-none before:absolute before:-left-40 before:-top-40 before:z-10 before:h-80 before:w-80 before:translate-x-[var(--mouse-x)] before:translate-y-[var(--mouse-y)] before:rounded-full before:bg-indigo-500/80 before:opacity-0 before:blur-3xl before:transition-opacity before:duration-500 after:pointer-events-none after:absolute after:-left-48 after:-top-48 after:z-30 after:h-64 after:w-64 after:translate-x-[var(--mouse-x)] after:translate-y-[var(--mouse-y)] after:rounded-full after:bg-indigo-500 after:opacity-0 after:blur-3xl after:transition-opacity after:duration-500 hover:after:opacity-20 group-hover:before:opacity-100"
+              className="group/card relative h-full overflow-hidden rounded-2xl bg-[#4A4A4A] p-px before:pointer-events-none before:absolute before:-left-40 before:-top-40 before:z-10 before:h-80 before:w-80 before:translate-x-[var(--mouse-x)] before:translate-y-[var(--mouse-y)] before:rounded-full before:bg-[#E9AD2C]/80 before:opacity-0 before:blur-3xl before:transition-opacity before:duration-500 after:pointer-events-none after:absolute after:-left-48 after:-top-48 after:z-30 after:h-64 after:w-64 after:translate-x-[var(--mouse-x)] after:translate-y-[var(--mouse-y)] after:rounded-full after:bg-[#E9AD2C] after:opacity-0 after:blur-3xl after:transition-opacity after:duration-500 hover:after:opacity-20 group-hover:before:opacity-100"
               href="#0"
             >
-              <div className="relative z-20 h-full overflow-hidden rounded-[inherit] bg-gray-950 after:absolute after:inset-0 after:bg-linear-to-br after:from-gray-900/50 after:via-gray-800/25 after:to-gray-900/50">
+              <div className="relative z-20 h-full overflow-hidden rounded-[inherit] bg-[#F8F6F4] shadow-lg border border-[#E9AD2C]/20">
                 {/* Arrow */}
                 <div
-                  className="absolute right-6 top-6 flex h-8 w-8 items-center justify-center rounded-full border border-gray-700/50 bg-gray-800/65 text-gray-200 opacity-0 transition-opacity group-hover/card:opacity-100"
+                  className="absolute right-6 top-6 flex h-8 w-8 items-center justify-center rounded-full border border-[#4A4A4A]/50 bg-[#708090]/80 text-[#F8F6F4] opacity-0 transition-opacity group-hover/card:opacity-100"
                   aria-hidden="true"
                 >
                   <svg
@@ -45,7 +44,7 @@ export default function Workflows() {
                     fill="none"
                   >
                     <path
-                      fill="#F4F4F5"
+                      fill="#F8F6F4"
                       d="m4.92 8-.787-.763 2.733-2.68H0V3.443h6.866L4.133.767 4.92 0 9 4 4.92 8Z"
                     />
                   </svg>
@@ -61,28 +60,28 @@ export default function Workflows() {
                 {/* Content */}
                 <div className="p-6">
                   <div className="mb-3">
-                    <span className="btn-sm relative rounded-full bg-gray-800/40 px-2.5 py-0.5 text-xs font-normal before:pointer-events-none before:absolute before:inset-0 before:rounded-[inherit] before:border before:border-transparent before:[background:linear-gradient(to_bottom,--theme(--color-gray-700/.15),--theme(--color-gray-700/.5))_border-box] before:[mask-composite:exclude_!important] before:[mask:linear-gradient(white_0_0)_padding-box,_linear-gradient(white_0_0)] hover:bg-gray-800/60">
-                      <span className="bg-linear-to-r from-indigo-500 to-indigo-200 bg-clip-text text-transparent">
-                        Built-in Tools
+                    <span className="btn-sm relative rounded-full bg-[#E9AD2C]/20 border border-[#E9AD2C]/40 px-2.5 py-0.5 text-xs font-semibold hover:bg-[#E9AD2C]/30 transition-colors">
+                      <span className="bg-[linear-gradient(to_right,#E9AD2C,#0A1C36)] bg-clip-text text-transparent">
+                        Gold Loan
                       </span>
                     </span>
                   </div>
-                  <p className="text-indigo-200/65">
-                    Streamline the product development flow with a content
-                    platform that's aligned across specs and insights.
+                  <p className="text-[#4A4A4A] leading-relaxed">
+                    Unlock the value of your gold with quick approvals and competitive interest rates, 
+                    designed to meet your immediate financial needs.
                   </p>
                 </div>
               </div>
             </a>
             {/* Card 2 */}
             <a
-              className="group/card relative h-full overflow-hidden rounded-2xl bg-gray-800 p-px before:pointer-events-none before:absolute before:-left-40 before:-top-40 before:z-10 before:h-80 before:w-80 before:translate-x-[var(--mouse-x)] before:translate-y-[var(--mouse-y)] before:rounded-full before:bg-indigo-500/80 before:opacity-0 before:blur-3xl before:transition-opacity before:duration-500 after:pointer-events-none after:absolute after:-left-48 after:-top-48 after:z-30 after:h-64 after:w-64 after:translate-x-[var(--mouse-x)] after:translate-y-[var(--mouse-y)] after:rounded-full after:bg-indigo-500 after:opacity-0 after:blur-3xl after:transition-opacity after:duration-500 hover:after:opacity-20 group-hover:before:opacity-100"
+              className="group/card relative h-full overflow-hidden rounded-2xl bg-[#4A4A4A] p-px before:pointer-events-none before:absolute before:-left-40 before:-top-40 before:z-10 before:h-80 before:w-80 before:translate-x-[var(--mouse-x)] before:translate-y-[var(--mouse-y)] before:rounded-full before:bg-[#E9AD2C]/80 before:opacity-0 before:blur-3xl before:transition-opacity before:duration-500 after:pointer-events-none after:absolute after:-left-48 after:-top-48 after:z-30 after:h-64 after:w-64 after:translate-x-[var(--mouse-x)] after:translate-y-[var(--mouse-y)] after:rounded-full after:bg-[#E9AD2C] after:opacity-0 after:blur-3xl after:transition-opacity after:duration-500 hover:after:opacity-20 group-hover:before:opacity-100"
               href="#0"
             >
-              <div className="relative z-20 h-full overflow-hidden rounded-[inherit] bg-gray-950 after:absolute after:inset-0 after:bg-linear-to-br after:from-gray-900/50 after:via-gray-800/25 after:to-gray-900/50">
+              <div className="relative z-20 h-full overflow-hidden rounded-[inherit] bg-[#F8F6F4] shadow-lg border border-[#E9AD2C]/20">
                 {/* Arrow */}
                 <div
-                  className="absolute right-6 top-6 flex h-8 w-8 items-center justify-center rounded-full border border-gray-700/50 bg-gray-800/65 text-gray-200 opacity-0 transition-opacity group-hover/card:opacity-100"
+                  className="absolute right-6 top-6 flex h-8 w-8 items-center justify-center rounded-full border border-[#4A4A4A]/50 bg-[#708090]/80 text-[#F8F6F4] opacity-0 transition-opacity group-hover/card:opacity-100"
                   aria-hidden="true"
                 >
                   <svg
@@ -92,7 +91,7 @@ export default function Workflows() {
                     fill="none"
                   >
                     <path
-                      fill="#F4F4F5"
+                      fill="#F8F6F4"
                       d="m4.92 8-.787-.763 2.733-2.68H0V3.443h6.866L4.133.767 4.92 0 9 4 4.92 8Z"
                     />
                   </svg>
@@ -108,28 +107,28 @@ export default function Workflows() {
                 {/* Content */}
                 <div className="p-6">
                   <div className="mb-3">
-                    <span className="btn-sm relative rounded-full bg-gray-800/40 px-2.5 py-0.5 text-xs font-normal before:pointer-events-none before:absolute before:inset-0 before:rounded-[inherit] before:border before:border-transparent before:[background:linear-gradient(to_bottom,--theme(--color-gray-700/.15),--theme(--color-gray-700/.5))_border-box] before:[mask-composite:exclude_!important] before:[mask:linear-gradient(white_0_0)_padding-box,_linear-gradient(white_0_0)] hover:bg-gray-800/60">
-                      <span className="bg-linear-to-r from-indigo-500 to-indigo-200 bg-clip-text text-transparent">
-                        Scale Instantly
+                    <span className="btn-sm relative rounded-full bg-[#E9AD2C]/20 border border-[#E9AD2C]/40 px-2.5 py-0.5 text-xs font-semibold hover:bg-[#E9AD2C]/30 transition-colors">
+                      <span className="bg-[linear-gradient(to_right,#E9AD2C,#0A1C36)] bg-clip-text text-transparent">
+                        Loan Against Property (LAP)
                       </span>
                     </span>
                   </div>
-                  <p className="text-indigo-200/65">
-                    Streamline the product development flow with a content
-                    platform that's aligned across specs and insights.
+                  <p className="text-[#4A4A4A] leading-relaxed">
+                    Leverage your property's value for significant funding, ideal for business expansion, education,
+                    or other major life expenses, with flexible repayment options.
                   </p>
                 </div>
               </div>
             </a>
             {/* Card 3 */}
             <a
-              className="group/card relative h-full overflow-hidden rounded-2xl bg-gray-800 p-px before:pointer-events-none before:absolute before:-left-40 before:-top-40 before:z-10 before:h-80 before:w-80 before:translate-x-[var(--mouse-x)] before:translate-y-[var(--mouse-y)] before:rounded-full before:bg-indigo-500/80 before:opacity-0 before:blur-3xl before:transition-opacity before:duration-500 after:pointer-events-none after:absolute after:-left-48 after:-top-48 after:z-30 after:h-64 after:w-64 after:translate-x-[var(--mouse-x)] after:translate-y-[var(--mouse-y)] after:rounded-full after:bg-indigo-500 after:opacity-0 after:blur-3xl after:transition-opacity after:duration-500 hover:after:opacity-20 group-hover:before:opacity-100"
+              className="group/card relative h-full overflow-hidden rounded-2xl bg-[#4A4A4A] p-px before:pointer-events-none before:absolute before:-left-40 before:-top-40 before:z-10 before:h-80 before:w-80 before:translate-x-[var(--mouse-x)] before:translate-y-[var(--mouse-y)] before:rounded-full before:bg-[#E9AD2C]/80 before:opacity-0 before:blur-3xl before:transition-opacity before:duration-500 after:pointer-events-none after:absolute after:-left-48 after:-top-48 after:z-30 after:h-64 after:w-64 after:translate-x-[var(--mouse-x)] after:translate-y-[var(--mouse-y)] after:rounded-full after:bg-[#E9AD2C] after:opacity-0 after:blur-3xl after:transition-opacity after:duration-500 hover:after:opacity-20 group-hover:before:opacity-100"
               href="#0"
             >
-              <div className="relative z-20 h-full overflow-hidden rounded-[inherit] bg-gray-950 after:absolute after:inset-0 after:bg-linear-to-br after:from-gray-900/50 after:via-gray-800/25 after:to-gray-900/50">
+              <div className="relative z-20 h-full overflow-hidden rounded-[inherit] bg-[#F8F6F4] shadow-lg border border-[#E9AD2C]/20">
                 {/* Arrow */}
                 <div
-                  className="absolute right-6 top-6 flex h-8 w-8 items-center justify-center rounded-full border border-gray-700/50 bg-gray-800/65 text-gray-200 opacity-0 transition-opacity group-hover/card:opacity-100"
+                  className="absolute right-6 top-6 flex h-8 w-8 items-center justify-center rounded-full border border-[#4A4A4A]/50 bg-[#708090]/80 text-[#F8F6F4] opacity-0 transition-opacity group-hover/card:opacity-100"
                   aria-hidden="true"
                 >
                   <svg
@@ -139,7 +138,7 @@ export default function Workflows() {
                     fill="none"
                   >
                     <path
-                      fill="#F4F4F5"
+                      fill="#F8F6F4"
                       d="m4.92 8-.787-.763 2.733-2.68H0V3.443h6.866L4.133.767 4.92 0 9 4 4.92 8Z"
                     />
                   </svg>
@@ -155,15 +154,14 @@ export default function Workflows() {
                 {/* Content */}
                 <div className="p-6">
                   <div className="mb-3">
-                    <span className="btn-sm relative rounded-full bg-gray-800/40 px-2.5 py-0.5 text-xs font-normal before:pointer-events-none before:absolute before:inset-0 before:rounded-[inherit] before:border before:border-transparent before:[background:linear-gradient(to_bottom,--theme(--color-gray-700/.15),--theme(--color-gray-700/.5))_border-box] before:[mask-composite:exclude_!important] before:[mask:linear-gradient(white_0_0)_padding-box,_linear-gradient(white_0_0)] hover:bg-gray-800/60">
-                      <span className="bg-linear-to-r from-indigo-500 to-indigo-200 bg-clip-text text-transparent">
-                        Tailored Flows
+                    <span className="btn-sm relative rounded-full bg-[#E9AD2C]/20 border border-[#E9AD2C]/40 px-2.5 py-0.5 text-xs font-semibold hover:bg-[#E9AD2C]/30 transition-colors">
+                      <span className="bg-[linear-gradient(to_left,#E9AD2C,#0A1C36)] bg-clip-text text-transparent">
+                        Investments (NCD)
                       </span>
                     </span>
                   </div>
-                  <p className="text-indigo-200/65">
-                    Streamline the product development flow with a content
-                    platform that's aligned across specs and insights.
+                  <p className="text-[#4A4A4A] leading-relaxed">
+                    Secure your future with our Non-Convertible Debentures, offering stable returns and a reliable way to grow your wealth.
                   </p>
                 </div>
               </div>

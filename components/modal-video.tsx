@@ -31,9 +31,12 @@ export default function ModalVideo({
   return (
     <div className="relative">
       {/* Secondary illustration */}
-      <div
+      {/* <div
         className="pointer-events-none absolute bottom-8 left-1/2 -z-10 -ml-28 -translate-x-1/2 translate-y-1/2"
         aria-hidden="true"
+        style={{
+          filter: 'hue-rotate(115deg) saturate(1.4) brightness(1.4) sepia(0.4)',
+        }}
       >
         <Image
           className="md:max-w-none"
@@ -42,11 +45,11 @@ export default function ModalVideo({
           height={1012}
           alt="Secondary illustration"
         />
-      </div>
+      </div> */}
 
       {/* Video thumbnail */}
       <button
-        className="group relative flex items-center justify-center rounded-2xl focus:outline-hidden focus-visible:ring-3 focus-visible:ring-indigo-200"
+        className="group relative flex items-center justify-center rounded-2xl focus:outline-hidden focus-visible:ring-3 focus-visible:ring-[#E9AD2C]/50"
         onClick={() => {
           setModalOpen(true);
         }}
@@ -54,7 +57,7 @@ export default function ModalVideo({
         data-aos="fade-up"
         data-aos-delay={200}
       >
-        <figure className="relative overflow-hidden rounded-2xl before:absolute before:inset-0 before:-z-10 before:bg-linear-to-br before:from-gray-900 before:via-indigo-500/20 before:to-gray-900">
+        <figure className="relative overflow-hidden rounded-2xl before:absolute before:inset-0 before:-z-10 before:bg-linear-to-br before:from-[#0A1C36] before:via-[#E9AD2C]/20 before:to-[#0A1C36]">
           <Image
             className="opacity-50 grayscale"
             src={thumb}
@@ -88,8 +91,8 @@ export default function ModalVideo({
                   y2={20}
                   gradientUnits="userSpaceOnUse"
                 >
-                  <stop stopColor="#6366F1" />
-                  <stop offset={1} stopColor="#6366F1" stopOpacity=".72" />
+                  <stop stopColor="#E9AD2C" />
+                  <stop offset={1} stopColor="#E9AD2C" stopOpacity=".72" />
                 </linearGradient>
               </defs>
             </svg>

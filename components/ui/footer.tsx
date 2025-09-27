@@ -4,7 +4,7 @@ import FooterIllustration from "@/public/images/footer-illustration.svg";
 
 export default function Footer() {
   return (
-    <footer>
+    <footer className="bg-[#D85622]">
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
         {/* Footer illustration */}
         <div
@@ -20,91 +20,67 @@ export default function Footer() {
           />
         </div>
         <div className="grid grid-cols-2 justify-between gap-12 py-8 sm:grid-rows-[auto_auto] md:grid-cols-4 md:grid-rows-[auto_auto] md:py-12 lg:grid-cols-[repeat(4,minmax(0,140px))_1fr] lg:grid-rows-1 xl:gap-20">
-          {/* 1st block */}
+          {/* 1st block - Products & Services */}
           <div className="space-y-2">
-            <h3 className="text-sm font-medium text-gray-200">Product</h3>
+            <h3 className="text-sm font-semibold text-[#0A1C36]">Products & Services</h3>
             <ul className="space-y-2 text-sm">
               <li>
                 <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
                   href="#0"
                 >
-                  Features
+                  Gold Loans
                 </a>
               </li>
               <li>
                 <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
                   href="#0"
                 >
-                  Integrations
+                  Loan Against Property
                 </a>
               </li>
               <li>
                 <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
                   href="#0"
                 >
-                  Pricing &amp; Plans
+                  Investment Opportunities
                 </a>
               </li>
               <li>
                 <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
                   href="#0"
                 >
-                  Changelog
-                </a>
-              </li>
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Our method
-                </a>
-              </li>
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  User policy
+                  Apply Now
                 </a>
               </li>
             </ul>
           </div>
-          {/* 2nd block */}
+          {/* 2nd block - Company */}
           <div className="space-y-2">
-            <h3 className="text-sm font-medium text-gray-200">Company</h3>
+            <h3 className="text-sm font-semibold text-[#0A1C36]">Company</h3>
             <ul className="space-y-2 text-sm">
               <li>
                 <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
                   href="#0"
                 >
-                  About us
+                  About Us
                 </a>
               </li>
               <li>
                 <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
                   href="#0"
                 >
-                  Diversity &amp; Inclusion
+                  Leadership
                 </a>
               </li>
               <li>
                 <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
-                  href="#0"
-                >
-                  Blog
-                </a>
-              </li>
-              <li>
-                <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
                   href="#0"
                 >
                   Careers
@@ -112,88 +88,104 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
                   href="#0"
                 >
-                  Financial statements
+                  CSR Activities
+                </a>
+              </li>
+              <li>
+                <a
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
+                  href="#0"
+                >
+                  Branch Locator
                 </a>
               </li>
             </ul>
           </div>
-          {/* 3rd block */}
+          {/* 3rd block - Investors */}
           <div className="space-y-2">
-            <h3 className="text-sm font-medium text-gray-200">Resources</h3>
+            <h3 className="text-sm font-semibold text-[#0A1C36]">Investors</h3>
             <ul className="space-y-2 text-sm">
               <li>
                 <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
                   href="#0"
                 >
-                  Community
+                  Annual Reports
                 </a>
               </li>
               <li>
                 <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
                   href="#0"
                 >
-                  Terms of service
+                  Quarterly Results
                 </a>
               </li>
               <li>
                 <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
                   href="#0"
                 >
-                  Report a vulnerability
+                  Corporate Governance
+                </a>
+              </li>
+              <li>
+                <a
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
+                  href="#0"
+                >
+                  Public Disclosures
                 </a>
               </li>
             </ul>
           </div>
-          {/* 4th block */}
+          {/* 4th block - Customer Support & Legal */}
           <div className="space-y-2">
-            <h3 className="text-sm font-medium text-gray-200">
-              Content Library
+            <h3 className="text-sm font-semibold text-[#0A1C36]">
+              Support & Legal
             </h3>
             <ul className="space-y-2 text-sm">
               <li>
                 <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
                   href="#0"
                 >
-                  Templates
+                  Customer Login
                 </a>
               </li>
               <li>
                 <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
                   href="#0"
                 >
-                  Tutorials
+                  Pay Online
                 </a>
               </li>
               <li>
                 <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
                   href="#0"
                 >
-                  Knowledge base
+                  Privacy Policy
                 </a>
               </li>
               <li>
                 <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
                   href="#0"
                 >
-                  Learn
+                  Fair Practice Code
                 </a>
               </li>
               <li>
                 <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
                   href="#0"
                 >
-                  Cookie manager
+                  Grievance Redressal
                 </a>
               </li>
             </ul>
@@ -204,59 +196,71 @@ export default function Footer() {
               <Logo />
             </div>
             <div className="text-sm">
-              <p className="mb-3 text-indigo-200/65">
-                © Cruip.com
-                <span className="text-gray-700"> · </span>
+              <p className="mb-3 text-[#F8F6F4]">
+                © 2024 Dhanam Investment and Finance Pvt. Ltd.{' '}
+                <span className="text-[#0A1C36]"> · </span>
                 <a
-                  className="text-indigo-200/65 transition hover:text-indigo-500"
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
                   href="#0"
                 >
-                  Terms
+                  Terms & Conditions
                 </a>
+                {' · '}
+                <a
+                  className="text-[#F8F6F4] transition hover:text-[#2C69E9]"
+                  href="#0"
+                >
+                  Privacy Policy
+                </a>
+              </p>
+              <p className="text-xs text-[#F8F6F4] mb-3">
+                RBI Licensed NBFC | CERSAI Registered | All Rights Reserved
               </p>
               <ul className="inline-flex gap-1">
                 <li>
                   <a
-                    className="flex items-center justify-center text-indigo-500 transition hover:text-indigo-400"
+                    className="flex items-center justify-center text-[#E9AD2C] transition hover:text-[#F8F6F4]"
                     href="#0"
-                    aria-label="Twitter"
+                    aria-label="LinkedIn"
                   >
                     <svg
                       className="h-8 w-8 fill-current"
                       viewBox="0 0 32 32"
                       xmlns="http://www.w3.org/2000/svg"
                     >
-                      <path d="m13.063 9 3.495 4.475L20.601 9h2.454l-5.359 5.931L24 23h-4.938l-3.866-4.893L10.771 23H8.316l5.735-6.342L8 9h5.063Zm-.74 1.347h-1.457l8.875 11.232h1.36l-8.778-11.232Z" />
+                      <path d="M23.3 8H8.7c-.4 0-.7.3-.7.7v14.7c0 .3.3.6.7.6h14.7c.4 0 .7-.3.7-.7V8.7c-.1-.4-.4-.7-.8-.7zM12.7 21.6h-2.3V14h2.4v7.6h-.1zM11.6 13c-.8 0-1.4-.7-1.4-1.4 0-.8.6-1.4 1.4-1.4.8 0 1.4.6 1.4 1.4-.1.7-.7 1.4-1.4 1.4zM21.6 21.6H19.3V18c0-1.4-.6-1.8-1.2-1.8-.7 0-1.4.4-1.4 1.8v3.6h-2.3V14h2.3v1c.3-.6 1.1-1.2 2.2-1.2 1.1 0 2.8.9 2.8 3.2v4.6h-.1z" />
                     </svg>
                   </a>
                 </li>
                 <li>
                   <a
-                    className="flex items-center justify-center text-indigo-500 transition hover:text-indigo-400"
+                    className="flex items-center justify-center text-[#E9AD2C] transition hover:text-[#F8F6F4]"
                     href="#0"
-                    aria-label="Medium"
+                    aria-label="Facebook"
                   >
                     <svg
                       className="h-8 w-8 fill-current"
                       viewBox="0 0 32 32"
                       xmlns="http://www.w3.org/2000/svg"
                     >
-                      <path d="M23 8H9a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V9a1 1 0 0 0-1-1Zm-1.708 3.791-.858.823a.251.251 0 0 0-.1.241V18.9a.251.251 0 0 0 .1.241l.838.823v.181h-4.215v-.181l.868-.843c.085-.085.085-.11.085-.241v-4.887l-2.41 6.131h-.329l-2.81-6.13V18.1a.567.567 0 0 0 .156.472l1.129 1.37v.181h-3.2v-.181l1.129-1.37a.547.547 0 0 0 .146-.472v-4.749a.416.416 0 0 0-.138-.351l-1-1.209v-.181H13.8l2.4 5.283 2.122-5.283h2.971l-.001.181Z" />
+                      <path d="M14.023 24L14 17h-3v-3h3v-2c0-2.7 1.672-4 4.08-4 1.153 0 2.144.086 2.433.124v2.821h-1.67c-1.31 0-1.563.623-1.563 1.536V14H21l-1 3h-2.72v7h-3.257z" />
                     </svg>
                   </a>
                 </li>
                 <li>
                   <a
-                    className="flex items-center justify-center text-indigo-500 transition hover:text-indigo-400"
+                    className="flex items-center justify-center text-[#E9AD2C] transition hover:text-[#F8F6F4]"
                     href="#0"
-                    aria-label="Github"
+                    aria-label="Instagram"
                   >
                     <svg
                       className="h-8 w-8 fill-current"
                       viewBox="0 0 32 32"
                       xmlns="http://www.w3.org/2000/svg"
                     >
-                      <path d="M16 8.2c-4.4 0-8 3.6-8 8 0 3.5 2.3 6.5 5.5 7.6.4.1.5-.2.5-.4V22c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.2-.9-1.2-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.3 1.9.9 2.3.7.1-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.6.8-2.1-.1-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8.6-.2 1.3-.3 2-.3s1.4.1 2 .3c1.5-1 2.2-.8 2.2-.8.4 1.1.2 1.9.1 2.1.5.6.8 1.3.8 2.1 0 3.1-1.9 3.7-3.7 3.9.3.4.6.9.6 1.6v2.2c0 .2.1.5.6.4 3.2-1.1 5.5-4.1 5.5-7.6-.1-4.4-3.7-8-8.1-8z" />
+                      <path d="M16 11.37A4.63 4.63 0 1 0 20.63 16 4.63 4.63 0 0 0 16 11.37zm0 7.64a3 3 0 1 1 3-3 3 3 0 0 1-3 3z" />
+                      <path d="M21.23 9.73a1.08 1.08 0 1 0-1.08 1.08 1.08 1.08 0 0 0 1.08-1.08z" />
+                      <path d="M20.54 6h-9.08A5.46 5.46 0 0 0 6 11.46v9.08A5.46 5.46 0 0 0 11.46 26h9.08A5.46 5.46 0 0 0 26 20.54v-9.08A5.46 5.46 0 0 0 20.54 6zM24.35 20.54a3.82 3.82 0 0 1-3.81 3.81h-9.08a3.82 3.82 0 0 1-3.81-3.81v-9.08a3.82 3.82 0 0 1 3.81-3.81h9.08a3.82 3.82 0 0 1 3.81 3.81z" />
                     </svg>
                   </a>
                 </li>

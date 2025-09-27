@@ -1,77 +1,97 @@
-export const metadata = {
-  title: "Sign In - Open PRO",
-  description: "Page description",
-};
+"use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 
 export default function SignIn() {
+  const router = useRouter();
+
+  const handleClose = () => {
+    router.back();
+  };
+
   return (
-    <section>
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="py-12 md:py-20">
-          {/* Section header */}
-          <div className="pb-12 text-center">
-            <h1 className="animate-[gradient_6s_linear_infinite] bg-[linear-gradient(to_right,var(--color-gray-200),var(--color-indigo-200),var(--color-gray-50),var(--color-indigo-300),var(--color-gray-200))] bg-[length:200%_auto] bg-clip-text font-nacelle text-3xl font-semibold text-transparent md:text-4xl">
-              Welcome back
+    <section className="min-h-screen bg-gradient-to-br from-[#F8F6F4] via-white to-[#E9AD2C]/5 flex items-center justify-center px-4 sm:px-6 py-8">
+      <div className="w-full max-w-md relative">
+        {/* Close Button */}
+        <button
+          onClick={handleClose}
+          className="absolute -top-4 -right-4 md:-top-6 md:-right-6 bg-white shadow-lg rounded-full p-2 hover:shadow-xl transition-all duration-200 hover:scale-110 z-10"
+          aria-label="Close"
+        >
+          <svg className="w-5 h-5 text-[#4A4A4A]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+
+        {/* Card */}
+        <div className="bg-white rounded-2xl shadow-xl p-6 md:p-8 border border-[#E9AD2C]/10">
+          {/* Header */}
+          <div className="text-center mb-8">
+            <div className="w-16 h-16 bg-gradient-to-br from-[#D85622] to-[#E9AD2C] rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M11 16l-4-4m0 0l4-4m-4 4h14m-5 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h7a3 3 0 013 3v1" />
+              </svg>
+            </div>
+            <h1 className="text-2xl md:text-3xl font-semibold text-[#0A1C36] mb-2">
+              Welcome Back
             </h1>
+            <p className="text-[#4A4A4A] text-sm">
+              Sign in to your account
+            </p>
           </div>
-          {/* Contact form */}
-          <form className="mx-auto max-w-[400px]">
-            <div className="space-y-5">
-              <div>
-                <label
-                  className="mb-1 block text-sm font-medium text-indigo-200/65"
-                  htmlFor="email"
-                >
-                  Email
+
+          {/* Form */}
+          <form className="space-y-5">
+            <div>
+              <label className="block text-sm font-medium text-[#0A1C36] mb-2" htmlFor="email">
+                Email Address
+              </label>
+              <input
+                id="email"
+                type="email"
+                className="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#D85622] focus:border-transparent transition-all duration-200 bg-gray-50 focus:bg-white"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
+
+            <div>
+              <div className="flex items-center justify-between mb-2">
+                <label className="block text-sm font-medium text-[#0A1C36]" htmlFor="password">
+                  Password
                 </label>
-                <input
-                  id="email"
-                  type="email"
-                  className="form-input w-full"
-                  placeholder="Your email"
-                />
+                <Link
+                  className="text-sm text-[#D85622] hover:text-[#c74b1a] transition-colors"
+                  href="/reset-password"
+                >
+                  Forgot Password?
+                </Link>
               </div>
-              <div>
-                <div className="mb-1 flex items-center justify-between gap-3">
-                  <label
-                    className="block text-sm font-medium text-indigo-200/65"
-                    htmlFor="password"
-                  >
-                    Password
-                  </label>
-                  <Link
-                    className="text-sm text-gray-600 hover:underline"
-                    href="/reset-password"
-                  >
-                    Forgot?
-                  </Link>
-                </div>
-                <input
-                  id="password"
-                  type="password"
-                  className="form-input w-full"
-                  placeholder="Your password"
-                />
-              </div>
+              <input
+                id="password"
+                type="password"
+                className="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#D85622] focus:border-transparent transition-all duration-200 bg-gray-50 focus:bg-white"
+                placeholder="Enter your password"
+                required
+              />
             </div>
-            <div className="mt-6 space-y-5">
-              <button className="btn w-full bg-linear-to-t from-indigo-600 to-indigo-500 bg-[length:100%_100%] bg-[bottom] text-white shadow-[inset_0px_1px_0px_0px_--theme(--color-white/.16)] hover:bg-[length:100%_150%]">
-                Sign in
-              </button>
-              <div className="flex items-center gap-3 text-center text-sm italic text-gray-600 before:h-px before:flex-1 before:bg-linear-to-r before:from-transparent before:via-gray-400/25 after:h-px after:flex-1 after:bg-linear-to-r after:from-transparent after:via-gray-400/25">
-                or
-              </div>
-              <button className="btn relative w-full bg-linear-to-b from-gray-800 to-gray-800/60 bg-[length:100%_100%] bg-[bottom] text-gray-300 before:pointer-events-none before:absolute before:inset-0 before:rounded-[inherit] before:border before:border-transparent before:[background:linear-gradient(to_right,var(--color-gray-800),var(--color-gray-700),var(--color-gray-800))_border-box] before:[mask-composite:exclude_!important] before:[mask:linear-gradient(white_0_0)_padding-box,_linear-gradient(white_0_0)] hover:bg-[length:100%_150%]">
-                Sign In with Google
+
+            <div className="pt-2">
+              <button
+                type="submit"
+                className="w-full bg-[#D85622] hover:bg-[#c74b1a] text-white font-semibold py-3 px-4 rounded-lg transition-all duration-300 hover:shadow-lg hover:scale-[1.02]"
+              >
+                Sign In
               </button>
             </div>
+
           </form>
+
           {/* Bottom link */}
-          <div className="mt-6 text-center text-sm text-indigo-200/65">
-            Don't you have an account?{" "}
-            <Link className="font-medium text-indigo-500" href="/signup">
+          <div className="mt-8 text-center text-sm text-[#4A4A4A]">
+            Don't have an account?{" "}
+            <Link className="font-semibold text-[#D85622] hover:text-[#c74b1a] transition-colors" href="/signup">
               Sign Up
             </Link>
           </div>
