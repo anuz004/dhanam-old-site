@@ -1,5 +1,7 @@
 export const metadata = {
-  title: "About Us - Your Trusted Partner in Lending Excellence",
+  title: {
+    absolute: "About Us - Dhanam Finance"
+  },
   description: "Learn about our mission, vision, and commitment to providing exceptional lending services and financial solutions.",
 };
 

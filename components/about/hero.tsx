@@ -9,7 +9,7 @@ export default function AboutHero() {
         data-aos="fade-up"
         data-aos-delay={100}
       >
-        About Dhanam Investment and Finance
+        Simple loans, quick financial solutions
       </h1>
       <p
         className="text-xl text-[#4A4A4A] max-w-3xl mx-auto leading-relaxed"

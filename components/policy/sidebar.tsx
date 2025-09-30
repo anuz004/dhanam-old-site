@@ -1,0 +1,133 @@
+"use client";
+
+interface SidebarProps {
+  readonly activePolicy: string;
+  readonly setActivePolicy: (policy: string) => void;
+  readonly language: string;
+}
+
+export default function Sidebar({ activePolicy, setActivePolicy, language }: SidebarProps) {
+  const policies = [
+    {
+      id: 'code-of-conduct',
+      english: 'Policy on Code of Conduct',
+      tamil: 'நெறிமுறை கொள்கை',
+      icon: (
+        <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+        </svg>
+      )
+    },
+    {
+      id: 'grievance-redressal',
+      english: 'Grievance Redressal Mechanism',
+      tamil: 'குறைதீர்த்தல் வழிமுறை',
+      icon: (
+        <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
+        </svg>
+      )
+    },
+    {
+      id: 'fair-practice-code',
+      english: 'Fair Practice Code - Tamil',
+      tamil: 'நியாயமான நடைமுறை கொள்கை',
+      icon: (
+        <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16l3-1m-3 1l-3-1" />
+        </svg>
+      )
+    },
+    {
+      id: 'loan-pricing-policy',
+      english: 'Loan Pricing Policy',
+      tamil: 'கடன் விலை நிர்ணய கொள்கை',
+      icon: (
+        <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+      )
+    },
+    {
+      id: 'customer-education',
+      english: 'Customer Education Literature',
+      tamil: 'வாடிக்கையாளர் கல்வி இலக்கியம்',
+      icon: (
+        <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+        </svg>
+      )
+    }
+  ];
+
+  return (
+    <div className="w-full lg:w-80 bg-white rounded-2xl shadow-xl border border-gray-100 lg:sticky lg:top-24 lg:h-[calc(100vh-7rem)] lg:overflow-y-auto">
+      <div className="p-6">
+        <h2 className="text-xl font-bold text-[#0A1C36] mb-6 flex items-center">
+          <div className="w-8 h-8 bg-gradient-to-br from-[#D85622] to-[#E9AD2C] rounded-lg flex items-center justify-center mr-3">
+            <svg className="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+            </svg>
+          </div>
+          {language === 'english' ? 'Our Policies' : 'எங்கள் கொள்கைகள்'}
+        </h2>
+        
+        <nav className="space-y-2">
+          {policies.map((policy) => (
+            <button
+              key={policy.id}
+              onClick={() => setActivePolicy(policy.id)}
+              className={`w-full flex items-center p-4 rounded-xl transition-all duration-200 text-left group ${
+                activePolicy === policy.id
+                  ? 'bg-gradient-to-r from-[#D85622] to-[#E9AD2C] text-white shadow-lg transform scale-[1.02]'
+                  : 'bg-gray-50 hover:bg-gray-100 text-[#0A1C36] hover:shadow-md hover:transform hover:scale-[1.01]'
+              }`}
+            >
+              <div className={`flex-shrink-0 mr-3 transition-colors duration-200 ${
+                activePolicy === policy.id ? 'text-white' : 'text-[#D85622] group-hover:text-[#E9AD2C]'
+              }`}>
+                {policy.icon}
+              </div>
+              
+              <div className="flex-1 min-w-0">
+                <h3 className={`font-medium text-sm transition-colors duration-200 ${
+                  activePolicy === policy.id ? 'text-white' : 'text-[#0A1C36]'
+                }`}>
+                  {language === 'english' ? policy.english : policy.tamil}
+                </h3>
+              </div>
+              
+              <div className={`ml-2 transition-transform duration-200 ${
+                activePolicy === policy.id ? 'transform rotate-90' : 'group-hover:transform group-hover:translate-x-1'
+              }`}>
+                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                </svg>
+              </div>
+            </button>
+          ))}
+        </nav>
+        
+        <div className="mt-6 p-4 bg-gradient-to-br from-[#F8F6F4] to-[#E9AD2C]/10 rounded-xl border border-[#E9AD2C]/20">
+          <div className="flex items-center mb-2">
+            <svg className="w-5 h-5 text-[#D85622] mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <h4 className="font-semibold text-[#0A1C36] text-sm">
+              {language === 'english' ? 'Need Help?' : 'உதவி தேவையா?'}
+            </h4>
+          </div>
+          <p className="text-xs text-[#0A1C36]/70 mb-3">
+            {language === 'english' 
+              ? 'Contact our support team for any policy-related queries.'
+              : 'கொள்கை தொடர்பான கேள்விகளுக்கு எங்கள் ஆதரவு குழுவை தொடர்பு கொள்ளுங்கள்.'
+            }
+          </p>
+          <button className="w-full bg-[#D85622] text-white text-xs font-medium py-2 px-3 rounded-lg hover:bg-[#E9AD2C] transition-colors duration-200">
+            {language === 'english' ? 'Contact Support' : 'ஆதரவை தொடர்பு கொள்ளுங்கள்'}
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}

@@ -35,6 +35,14 @@ export default function Header() {
                   About Us
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/policy"
+                  className="text-[#F8F6F4] hover:text-[#2C69E9] transition-colors duration-200 text-sm font-medium"
+                >
+                  Policy
+                </Link>
+              </li>
             </ul>
           </nav>
 
@@ -51,7 +59,7 @@ export default function Header() {
             <li>
               <Link
                 href="/signup"
-                className="btn-sm bg-black py-[5px] text-[#E9AD2C] font-semibold hover:bg-gray-800 transition-colors duration-200"
+                className="btn-sm relative bg-white py-[5px] text-black font-medium hover:bg-gray-100 transition-colors duration-200"
               >
                 Register
               </Link>
@@ -109,6 +117,13 @@ export default function Header() {
                 onClick={() => setMobileNavOpen(false)}
               >
                 About Us
+              </Link>
+              <Link
+                href="/policy"
+                className="block text-[#F8F6F4] hover:text-[#2C69E9] transition-all duration-200 text-sm font-medium py-2 px-2 rounded-lg hover:bg-white/10 transform hover:translate-x-1"
+                onClick={() => setMobileNavOpen(false)}
+              >
+                Policy
               </Link>
               <div className="flex flex-col gap-2 pt-2 border-t border-[#F8F6F4]/20">
                 <Link
