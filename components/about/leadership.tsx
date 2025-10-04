@@ -170,7 +170,7 @@ export default function Leadership() {
 
           <div className="grid md:grid-cols-1 gap-6">
             {[
-              "Transitioned from community micro-lending (Kulu loans) to professional secured lending.",
+              "Transitioned from community micro-lending to professional secured lending.",
               "Built a portfolio of ₹100+ Crore in LAP and Gold Loans.",
               "Expanded to 37 branches across Tamil Nadu.",
               "Trusted by thousands of customers for quick and reliable financial services.",

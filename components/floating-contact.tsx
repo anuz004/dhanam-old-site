@@ -28,7 +28,7 @@ export default function FloatingContact() {
             style={{ animationDelay: '0ms' }}
           >
             <a
-              href="https://wa.me/917358886658"
+              href="https://wa.me/917305022272"
               target="_blank"
               rel="noopener noreferrer"
               className="group flex items-center space-x-3 bg-[#25D366] hover:bg-[#20BA5A] text-white px-4 py-3 rounded-full shadow-lg transition-all duration-300 hover:shadow-xl hover:scale-105"
@@ -54,7 +54,7 @@ export default function FloatingContact() {
             style={{ animationDelay: '100ms' }}
           >
             <a
-              href="tel:+917358886658"
+              href="tel:+91 73050 22272"
               className="group flex items-center space-x-3 bg-[#E9AD2C] hover:bg-[#d4941a] text-[#0A1C36] px-4 py-3 rounded-full shadow-lg transition-all duration-300 hover:shadow-xl hover:scale-105"
             >
               <div className="flex items-center justify-center w-6 h-6">
@@ -78,7 +78,7 @@ export default function FloatingContact() {
             style={{ animationDelay: '200ms' }}
           >
             <a
-              href="mailto:info@dhanam.com"
+              href="mailto:contact@dhanam.finance"
               className="group flex items-center space-x-3 bg-[#708090] hover:bg-[#5a6b7a] text-[#F8F6F4] px-4 py-3 rounded-full shadow-lg transition-all duration-300 hover:shadow-xl hover:scale-105"
             >
               <div className="flex items-center justify-center w-6 h-6">

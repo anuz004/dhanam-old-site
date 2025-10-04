@@ -16,9 +16,9 @@ function CertificationItem({ title, description, imageSrc, color, delay }: Certi
       shadow: 'hover:shadow-[#E9AD2C]/10'
     },
     navy: {
-      bg: 'bg-gradient-to-br from-[#0A1C36]/10 to-[#0A1C36]/5',
-      border: 'border-[#0A1C36]/20 hover:border-[#0A1C36]/40',
-      shadow: 'hover:shadow-[#0A1C36]/10'
+      bg: 'bg-gradient-to-br from-[#A0522D]/10 to-[#A0522D]/5',
+      border: 'border-[#A0522D]/20 hover:border-[#A0522D]/40',
+      shadow: 'hover:shadow-[#A0522D]/10'
     },
     slate: {
       bg: 'bg-gradient-to-br from-[#708090]/10 to-[#708090]/5',

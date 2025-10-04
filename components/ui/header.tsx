@@ -8,9 +8,9 @@ export default function Header() {
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
 
   return (
-    <header className="z-30 mt-2 w-full md:mt-5">
+  <header className="z-30 mt-2 w-full md:mt-5 sticky top-0 left-0 bg-transparent">
       <div className="mx-auto max-w-[1500px] xl:px-4 sm:px-6">
-        <div className="relative flex h-14 items-center justify-between gap-3 rounded-2xl bg-[#D85622]/90 px-3 before:pointer-events-none before:absolute before:inset-0 before:rounded-[inherit] before:border before:border-transparent before:[background:linear-gradient(to_right,#4A4A4A,#708090,#4A4A4A)_border-box] before:[mask-composite:exclude_!important] before:[mask:linear-gradient(white_0_0)_padding-box,_linear-gradient(white_0_0)] after:absolute after:inset-0 after:-z-10 after:backdrop-blur-xs">
+        <div className="relative flex h-16 items-center justify-between gap-3 rounded-2xl bg-[#D85622]/90 px-4 before:pointer-events-none before:absolute before:inset-0 before:rounded-[inherit] before:border before:border-transparent before:[background:linear-gradient(to_right,#4A4A4A,#708090,#4A4A4A)_border-box] before:[mask-composite:exclude_!important] before:[mask:linear-gradient(white_0_0)_padding-box,_linear-gradient(white_0_0)] after:absolute after:inset-0 after:-z-10 after:backdrop-blur-xs">
           {/* Site branding */}
           <div className="flex flex-1 items-center">
             <Logo />
@@ -22,7 +22,7 @@ export default function Header() {
               <li>
                 <Link
                   href="/"
-                  className="text-[#F8F6F4] hover:text-[#2C69E9] transition-colors duration-200 text-sm font-medium"
+                  className="text-[#F8F6F4] hover:text-[#2C69E9] transition-colors duration-200 text-lg font-semibold"
                 >
                   Home
                 </Link>
@@ -30,7 +30,7 @@ export default function Header() {
               <li>
                 <Link
                   href="/about"
-                  className="text-[#F8F6F4] hover:text-[#2C69E9] transition-colors duration-200 text-sm font-medium"
+                  className="text-[#F8F6F4] hover:text-[#2C69E9] transition-colors duration-200 text-lg font-semibold"
                 >
                   About Us
                 </Link>
@@ -38,7 +38,7 @@ export default function Header() {
               <li>
                 <Link
                   href="/policy"
-                  className="text-[#F8F6F4] hover:text-[#2C69E9] transition-colors duration-200 text-sm font-medium"
+                  className="text-[#F8F6F4] hover:text-[#2C69E9] transition-colors duration-200 text-lg font-semibold"
                 >
                   Policy
                 </Link>
@@ -74,7 +74,7 @@ export default function Header() {
               onClick={() => setMobileNavOpen(!mobileNavOpen)}
             >
               <svg
-                className="h-6 w-6 transition-transform duration-300 ease-in-out"
+                className="h-8 w-8 transition-transform duration-300 ease-in-out"
                 viewBox="0 0 24 24"
                 xmlns="http://www.w3.org/2000/svg"
                 style={{ transform: mobileNavOpen ? 'rotate(180deg)' : 'rotate(0deg)' }}
@@ -106,21 +106,21 @@ export default function Header() {
             <nav className="space-y-3">
               <Link
                 href="/"
-                className="block text-[#F8F6F4] hover:text-[#2C69E9] transition-all duration-200 text-sm font-medium py-2 px-2 rounded-lg hover:bg-white/10 transform hover:translate-x-1"
+                className="block text-[#F8F6F4] hover:text-[#2C69E9] transition-all duration-200 text-lg font-semibold py-2 px-2 rounded-lg hover:bg-white/10 transform hover:translate-x-1"
                 onClick={() => setMobileNavOpen(false)}
               >
                 Home
               </Link>
               <Link
                 href="/about"
-                className="block text-[#F8F6F4] hover:text-[#2C69E9] transition-all duration-200 text-sm font-medium py-2 px-2 rounded-lg hover:bg-white/10 transform hover:translate-x-1"
+                className="block text-[#F8F6F4] hover:text-[#2C69E9] transition-all duration-200 text-lg font-semibold py-2 px-2 rounded-lg hover:bg-white/10 transform hover:translate-x-1"
                 onClick={() => setMobileNavOpen(false)}
               >
                 About Us
               </Link>
               <Link
                 href="/policy"
-                className="block text-[#F8F6F4] hover:text-[#2C69E9] transition-all duration-200 text-sm font-medium py-2 px-2 rounded-lg hover:bg-white/10 transform hover:translate-x-1"
+                className="block text-[#F8F6F4] hover:text-[#2C69E9] transition-all duration-200 text-lg font-semibold py-2 px-2 rounded-lg hover:bg-white/10 transform hover:translate-x-1"
                 onClick={() => setMobileNavOpen(false)}
               >
                 Policy
@@ -135,7 +135,7 @@ export default function Header() {
                 </Link>
                 <Link
                   href="/signup"
-                  className="btn-sm bg-black text-[#E9AD2C] font-semibold hover:bg-gray-800 transition-all duration-200 text-center py-2 transform hover:scale-[1.02] hover:shadow-md"
+                  className="btn-sm bg-white text-black font-medium hover:bg-gray-100 transition-all duration-200 text-center py-2 transform hover:scale-[1.02] hover:shadow-md"
                   onClick={() => setMobileNavOpen(false)}
                 >
                   Register

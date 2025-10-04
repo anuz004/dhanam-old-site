@@ -9,10 +9,10 @@ interface VisionMissionCardProps {
 function VisionMissionCard({ title, content, icon, delay, variant }: VisionMissionCardProps) {
   const variants = {
     vision: {
-      container: "bg-gradient-to-br from-[#0A1C36] to-[#0A1C36]/90 text-white",
-      iconBg: "bg-[#E9AD2C]",
+      container: "bg-gradient-to-br from-[#D85622] to-[#E9AD2C] text-white",
+      iconBg: "bg-white",
       titleColor: "text-white",
-      contentColor: "text-gray-100"
+      contentColor: "text-white/90"
     },
     mission: {
       container: "bg-gradient-to-br from-[#F8F6F4] to-white border border-[#E9AD2C]/20",
@@ -68,7 +68,7 @@ export default function VisionMission() {
       title: "Our Vision",
       content: "To emerge as a leading NBFC in India by delivering transparent, affordable, and customer-first financial solutions that help people unlock opportunities and achieve their goals.",
       icon: (
-        <svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+        <svg className="w-8 h-8 text-[#D85622]" fill="currentColor" viewBox="0 0 20 20">
           <path d="M10 12a2 2 0 100-4 2 2 0 000 4z" />
           <path fillRule="evenodd" d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z" clipRule="evenodd" />
         </svg>

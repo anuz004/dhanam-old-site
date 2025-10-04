@@ -12,7 +12,7 @@ export default function HeroHome() {
           The default py-8 md:py-12 is good, but let's be more aggressive
           for the initial content view.
         */}
-        <div className="py-6 md:py-12">
+        <div className="py-0 md:py-4">
           
           {/* Company Logo */}
           <div 

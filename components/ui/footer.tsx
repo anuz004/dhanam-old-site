@@ -216,6 +216,10 @@ export default function Footer() {
               <p className="text-xs text-[#F8F6F4] mb-3">
                 RBI Licensed NBFC | CERSAI Registered | All Rights Reserved
               </p>
+              <div className="mb-3">
+                <span className="block text-[#F8F6F4] text-sm">Contact: <a href="mailto:contact@dhanam.finance" className="underline hover:text-[#E9AD2C]">contact@dhanam.finance</a></span>
+                <span className="block text-[#F8F6F4] text-sm">Phone: <a href="tel:+917305022272" className="underline hover:text-[#E9AD2C]">+91 73050 22272</a></span>
+              </div>
               <ul className="inline-flex gap-1">
                 <li>
                   <a

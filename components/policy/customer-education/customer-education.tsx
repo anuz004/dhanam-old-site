@@ -1,119 +1,120 @@
-"use client";
-
-interface CustomerEducationProps {
-  readonly language: string;
-}
-
-export default function CustomerEducation({ language }: CustomerEducationProps) {
+export default function CustomerEducation() {
   return (
-    <div className="space-y-8">
-      <div className="bg-white rounded-xl p-8 shadow-sm border border-gray-100">
-        <h2 className="text-2xl font-bold text-[#0A1C36] mb-6 flex items-center">
-          <div className="w-8 h-8 bg-gradient-to-br from-[#D85622] to-[#E9AD2C] rounded-lg flex items-center justify-center mr-3">
-            <svg className="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-            </svg>
+    <div className="space-y-8 font-sans">
+      <div className="bg-white rounded-xl p-6 md:p-8 shadow-sm border border-gray-100">
+        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between mb-6 gap-4">
+          <h1 className="text-2xl font-bold text-[#0A1C36] flex items-center">
+            <div className="w-8 h-8 bg-gradient-to-br from-[#D85622] to-[#E9AD2C] rounded-lg flex items-center justify-center mr-3 flex-shrink-0">
+              <svg className="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+              </svg>
+            </div>
+            Customer Education Literature on the Classification of Assets on Account of Default
+          </h1>
+        </div>
+        
+        <div className="text-[#0A1C36]/80 space-y-8">
+          <div className="bg-gradient-to-r from-[#F8F6F4] to-[#E9AD2C]/10 p-6 rounded-xl border-l-4 border-[#D85622]">
+            <p className="text-base text-[#0A1C36]/70 leading-relaxed mb-6">
+              Following, Para 14.4.6 of RBI Master Direction has reference numbers RBI/DoR/2023-24/106 DoR.FIN.REC. No.45/03.10.119/2023-24 dated 19-10-2023, on Reserve Bank of India (Non-Banking Financial Company - Scale Based Regulation) Directions, 2023, the repayment and the classification of the loan account in the event of default in payment of overdue, some of the important terms and conditions in this regard are explained as follows:
+            </p>
           </div>
-          {language === 'english' ? 'Customer Education Literature' : 'வாடிக்கையாளர் கல்வி இலக்கியம்'}
-        </h2>
 
-        <div className="prose prose-lg max-w-none text-[#0A1C36]/80 space-y-6">
-          <p className="text-lg leading-relaxed">
-            {language === 'english' 
-              ? 'We believe in empowering our customers with knowledge about financial products and services to help them make informed decisions.'
-              : 'நிதி தயாரிப்புகள் மற்றும் சேவைகள் பற்றிய அறிவுடன் எங்கள் வாடிக்கையாளர்களை வலுப்படுத்துவதில் நாங்கள் நம்புகிறோம், இது அவர்களுக்கு தகவலறிந்த முடிவுகளை எடுக்க உதவுகிறது.'
-            }
-          </p>
-
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="space-y-6">
             <div className="bg-gradient-to-r from-[#F8F6F4] to-[#E9AD2C]/10 p-6 rounded-xl border-l-4 border-[#D85622]">
-              <h3 className="text-xl font-semibold text-[#0A1C36] mb-4">
-                {language === 'english' ? 'Educational Resources' : 'கல்வி வளங்கள்'}
-              </h3>
+              <h2 className="text-xl font-semibold text-[#0A1C36] mb-4 flex items-center">
+                <span className="bg-[#D85622] text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">1</span>
+                POS (Principal Outstanding)
+              </h2>
+              <p className="text-base text-[#0A1C36]/70 leading-relaxed">
+                The outstanding principal balance of a loan/credit facility is simply the total amount of principal outstanding in the particular loan which doesn't include the accrued interest, default interest, other charges etc.
+              </p>
+            </div>
+
+            <div className="bg-gradient-to-r from-[#F8F6F4] to-[#E9AD2C]/10 p-6 rounded-xl border-l-4 border-[#D85622]">
+              <h2 className="text-xl font-semibold text-[#0A1C36] mb-4 flex items-center">
+                <span className="bg-[#D85622] text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">2</span>
+                Overdue
+              </h2>
+              <p className="text-base text-[#0A1C36]/70 leading-relaxed">
+                Any amount due to the lender under any credit facility is 'overdue' if it is not paid on the due date agreed by the lender with the borrower. Suppose there is any overdue in an account. In that case, the default/non-repayment is reported to credit bureau companies like CIBIL, etc., and the customer's CIBIL report will reflect defaults and their classification status.
+              </p>
+            </div>
+
+            <div className="bg-gradient-to-r from-[#F8F6F4] to-[#E9AD2C]/10 p-6 rounded-xl border-l-4 border-[#D85622]">
+              <h2 className="text-xl font-semibold text-[#0A1C36] mb-4 flex items-center">
+                <span className="bg-[#D85622] text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">3</span>
+                DPD (Days past due)
+              </h2>
+              <p className="text-base text-[#0A1C36]/70 leading-relaxed">
+                It indicates whether you have been consistent in your repayments and, if you have missed any, how many instalments you have missed and by how many days. Concerning a particular loan, the number of days till day for which any principal/ interest/ EMI or any of its instalments for that loan are overdue and not paid as per the day-end process.
+              </p>
+            </div>
+
+            <div className="bg-gradient-to-r from-[#F8F6F4] to-[#E9AD2C]/10 p-6 rounded-xl border-l-4 border-[#D85622]">
+              <h2 className="text-xl font-semibold text-[#0A1C36] mb-4 flex items-center">
+                <span className="bg-[#D85622] text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">4</span>
+                SMA (Special Mention Account)
+              </h2>
+              <p className="text-base text-[#0A1C36]/70 leading-relaxed mb-4">
+                The Borrower Loan accounts shall be downgraded to the SMA classification defined below upon the Borrowers' failure to pay any EMI by the due date, outstanding Dues, or any other amount wholly or partly overdue.
+              </p>
               
-              <div className="space-y-3">
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#D85622] rounded-full mt-2 flex-shrink-0"></div>
-                  <span className="text-sm text-[#0A1C36]/70">
-                    {language === 'english' ? 'Loan application guides' : 'கடன் விண்ணப்ப வழிகாட்டுதல்கள்'}
-                  </span>
-                </div>
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#D85622] rounded-full mt-2 flex-shrink-0"></div>
-                  <span className="text-sm text-[#0A1C36]/70">
-                    {language === 'english' ? 'Financial planning tips' : 'நிதி திட்டமிடல் குறிப்புகள்'}
-                  </span>
-                </div>
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#D85622] rounded-full mt-2 flex-shrink-0"></div>
-                  <span className="text-sm text-[#0A1C36]/70">
-                    {language === 'english' ? 'Investment basics' : 'முதலீட்டு அடிப்படைகள்'}
-                  </span>
-                </div>
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#D85622] rounded-full mt-2 flex-shrink-0"></div>
-                  <span className="text-sm text-[#0A1C36]/70">
-                    {language === 'english' ? 'Risk management' : 'ஆபத்து மேலாண்மை'}
-                  </span>
-                </div>
+              <div className="overflow-x-auto">
+                <table className="w-full border-collapse bg-white rounded-lg shadow-sm">
+                  <thead>
+                    <tr className="bg-[#D85622] text-white">
+                      <th className="border border-gray-300 px-4 py-3 text-left font-semibold">SMA Sub-categories</th>
+                      <th className="border border-gray-300 px-4 py-3 text-left font-semibold">Basis for classification - Principal or interest payment or any another amount wholly or partly overdue</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr className="hover:bg-gray-50">
+                      <td className="border border-gray-300 px-4 py-3 font-semibold text-[#D85622]">SMA-0</td>
+                      <td className="border border-gray-300 px-4 py-3 text-[#0A1C36]/70">Up to 30 days</td>
+                    </tr>
+                    <tr className="hover:bg-gray-50">
+                      <td className="border border-gray-300 px-4 py-3 font-semibold text-[#D85622]">SMA-1</td>
+                      <td className="border border-gray-300 px-4 py-3 text-[#0A1C36]/70">More than 30 days and up to 60 days</td>
+                    </tr>
+                    <tr className="hover:bg-gray-50">
+                      <td className="border border-gray-300 px-4 py-3 font-semibold text-[#D85622]">SMA-2</td>
+                      <td className="border border-gray-300 px-4 py-3 text-[#0A1C36]/70">More than 60 days and up to 90 days</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
             </div>
 
-            <div className="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
-              <h3 className="text-xl font-semibold text-[#0A1C36] mb-4">
-                {language === 'english' ? 'Available Formats' : 'கிடைக்கும் வடிவங்கள்'}
-              </h3>
-              
-              <div className="space-y-3">
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#E9AD2C] rounded-full mt-2 flex-shrink-0"></div>
-                  <span className="text-sm text-[#0A1C36]/70">
-                    {language === 'english' ? 'Printed brochures' : 'அச்சிடப்பட்ட துண்டுப்பிரசுரங்கள்'}
-                  </span>
-                </div>
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#E9AD2C] rounded-full mt-2 flex-shrink-0"></div>
-                  <span className="text-sm text-[#0A1C36]/70">
-                    {language === 'english' ? 'Digital downloads' : 'டிஜிட்டல் பதிவிறக்கங்கள்'}
-                  </span>
-                </div>
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#E9AD2C] rounded-full mt-2 flex-shrink-0"></div>
-                  <span className="text-sm text-[#0A1C36]/70">
-                    {language === 'english' ? 'Video tutorials' : 'வீடியோ பயிற்சி'}
-                  </span>
-                </div>
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#E9AD2C] rounded-full mt-2 flex-shrink-0"></div>
-                  <span className="text-sm text-[#0A1C36]/70">
-                    {language === 'english' ? 'Interactive workshops' : 'ஊடாடும் பயிற்சி'}
-                  </span>
-                </div>
+            <div className="bg-gradient-to-r from-[#F8F6F4] to-[#E9AD2C]/10 p-6 rounded-xl border-l-4 border-[#D85622]">
+              <h2 className="text-xl font-semibold text-[#0A1C36] mb-4 flex items-center">
+                <span className="bg-[#D85622] text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">5</span>
+                NPA (Non-Performing Asset)
+              </h2>
+              <div className="space-y-4">
+                <p className="text-base text-[#0A1C36]/70 leading-relaxed">
+                  A Loan account is classified as NPA upon failure of the Borrower to pay any EMI for a period of more than 90 days. Once the borrower is classified as NPA, the loan accounts shall remain classified as NPA until the entire arrears of interest and principal are paid in full by the Borrower.
+                </p>
+                <p className="text-base text-[#0A1C36]/70 leading-relaxed">
+                  The reporting to Credit Information Companies (Credit Bureaus) and Regulatory bodies would be as per this norm.
+                </p>
               </div>
             </div>
           </div>
 
           <div className="bg-blue-50 border border-blue-200 rounded-xl p-6">
             <h3 className="text-lg font-semibold text-[#0A1C36] mb-3 flex items-center">
-              <svg className="w-5 h-5 text-blue-600 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <svg className="w-5 h-5 text-blue-600 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
-              {language === 'english' ? 'How to Access' : 'எப்படி அணுகுவது'}
+              Illustration
             </h3>
-            <p className="text-sm text-[#0A1C36]/70 mb-3">
-              {language === 'english' 
-                ? 'Educational materials are available at all our branches and can be downloaded from our website:'
-                : 'கல்வி பொருட்கள் எங்கள் அனைத்து கிளைகளிலும் கிடைக்கின்றன மற்றும் எங்கள் வலைத்தளத்திலிருந்து பதிவிறக்கம் செய்யலாம்:'
-              }
+            <p className="text-base text-[#0A1C36]/70 leading-relaxed">
+              If the due date of a loan account is March 31, 2024, and full dues are received after the lending institution runs the day-end process for this date, the date of overdue shall be March 31, 2024. If it continues to remain overdue, then this account shall get tagged as SMA-1 upon running the day-end process on April 30, 2024, i.e., upon completion of 30 days of being continuously overdue. Accordingly, the date of SMA-1 classification for that account shall be April 30, 2024.
             </p>
-            <div className="flex flex-wrap gap-2">
-              <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-blue-100 text-blue-800">
-                www.dhanamfinance.com/education
-              </span>
-              <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">
-                {language === 'english' ? 'Free Download' : 'இலவச பதிவிறக்கம்'}
-              </span>
-            </div>
+            <p className="text-base text-[#0A1C36]/70 leading-relaxed mt-4">
+              Similarly, if the account continues to remain overdue, it shall get tagged as SMA-2 upon running the day-end process on May 30, 2024, and if it continues to remain overdue further, it shall get classified as NPA upon running the day-end process as per extant asset classification norms.
+            </p>
           </div>
         </div>
       </div>

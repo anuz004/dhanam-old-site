@@ -41,10 +41,10 @@ function ServiceCard({ title, description, features, icon, variant, delay }: Ser
       accent: "text-[#E9AD2C]"
     },
     property: {
-      gradient: "bg-gradient-to-br from-[#0A1C36]/5 via-[#0A1C36]/10 to-[#0A1C36]/5",
-      border: "border-[#0A1C36]/20 hover:border-[#0A1C36]/40",
-      iconBg: "bg-gradient-to-br from-[#0A1C36] to-[#0A1C36]/80",
-      accent: "text-[#0A1C36]"
+      gradient: "bg-gradient-to-br from-[#8B4513]/5 via-[#8B4513]/10 to-[#8B4513]/5",
+      border: "border-[#8B4513]/20 hover:border-[#8B4513]/40",
+      iconBg: "bg-gradient-to-br from-[#8B4513] to-[#D2691E]",
+      accent: "text-[#8B4513]"
     }
   };
 
@@ -137,7 +137,7 @@ export default function CompanyOverview() {
               }
             />
             <StatCard
-              number="5+"
+              number="15+"
               label="Years Experience"
               delay={300}
               icon={
@@ -147,7 +147,7 @@ export default function CompanyOverview() {
               }
             />
             <StatCard
-              number="1000+"
+              number="50000+"
               label="Happy Customers"
               delay={400}
               icon={
@@ -168,10 +168,10 @@ export default function CompanyOverview() {
               </h2>
               <div className="space-y-6 text-lg text-[#4A4A4A] leading-relaxed">
                 <p>
-                  We began our journey with a simple mission: <strong className="text-[#0A1C36]">empowering women through community-based group loans (Kulu loans)</strong>. These grassroots efforts helped families take their first steps toward financial independence and showed us the transformative power of accessible credit.
+                  We began our journey with a simple mission: <strong className="text-[#0A1C36]">empowering women through community-based group loans</strong>. These grassroots efforts helped families take their first steps toward financial independence and showed us the transformative power of accessible credit.
                 </p>
                 <p>
-                  Today, we've evolved into a <strong className="text-[#0A1C36]">professional NBFC with RBI certification</strong>, serving customers across 37 branches in Tamil Nadu. Our growth reflects our commitment to transparency, competitive rates, and customer-first service.
+                  As an established <strong className="text-[#0A1C36]">NBFC with RBI certification</strong>, we have been serving customers across 37 branches in Tamil Nadu for over 15 years. Our growth reflects our commitment to transparency, competitive rates, and customer-first service.
                 </p>
                 <div className="bg-gradient-to-r from-[#E9AD2C]/10 to-[#0A1C36]/10 p-6 rounded-2xl border border-[#E9AD2C]/20">
                   <p className="text-[#0A1C36] font-semibold text-xl">
@@ -181,14 +181,14 @@ export default function CompanyOverview() {
               </div>
             </div>
             <div data-aos="fade-left" className="relative">
-              <div className="relative bg-gradient-to-br from-[#0A1C36] to-[#0A1C36]/80 p-8 rounded-3xl text-white">
+              <div className="relative bg-gradient-to-br from-[#D85622] to-[#E9AD2C] p-8 rounded-3xl text-white">
                 <div className="absolute top-0 right-0 w-24 h-24 bg-[#E9AD2C]/20 rounded-full transform translate-x-8 -translate-y-8"></div>
                 <div className="relative">
                   <h3 className="text-2xl font-bold mb-6">Why Choose Dhanam?</h3>
                   <ul className="space-y-4">
                     <li className="flex items-start gap-3">
                       <div className="w-2 h-2 bg-[#E9AD2C] rounded-full mt-2"></div>
-                      <span>Lower interest rates than market leaders</span>
+                      <span>Competitive interest rates</span>
                     </li>
                     <li className="flex items-start gap-3">
                       <div className="w-2 h-2 bg-[#E9AD2C] rounded-full mt-2"></div>
@@ -244,7 +244,7 @@ export default function CompanyOverview() {
               title="Loan Against Property"
               description="Leverage your property for business expansion or personal needs with competitive rates."
               features={[
-                "Lower interest rates than market leaders",
+                "Competitive interest rates",
                 "For individuals and businesses",
                 "Transparent and hassle-free process",
                 "Flexible tenure options",

@@ -29,7 +29,7 @@ echo "🏃 Starting application..."
 docker run -d \
     --name dhanam-finance \
     --restart unless-stopped \
-    -p 80:3000 \
+    -p 3000:3000 \
     simdevs/dhanam-finance-website:latest
 
 # Install and setup nginx

@@ -1,11 +1,6 @@
 "use client";
 
-interface HeroProps {
-  readonly language: string;
-  readonly toggleLanguage: () => void;
-}
-
-export default function Hero({ language, toggleLanguage }: HeroProps) {
+export default function Hero() {
   return (
     <div className="text-center mb-12">
       <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-[#D85622] to-[#E9AD2C] rounded-2xl mb-6">
@@ -15,40 +10,12 @@ export default function Hero({ language, toggleLanguage }: HeroProps) {
       </div>
       
       <h1 className="text-4xl md:text-5xl font-bold text-[#0A1C36] mb-6">
-        {language === 'english' ? 'Policy on Code of Conduct' : 'நெறிமுறை கொள்கை'}
+        Policy on Code of Conduct
       </h1>
       
-      {/* Language Toggle */}
-      <div className="flex items-center justify-center mb-8">
-        <div className="bg-white rounded-full p-1 shadow-lg border border-[#E9AD2C]/20">
-          <button
-            onClick={toggleLanguage}
-            className={`px-6 py-2 rounded-full font-medium transition-all duration-200 ${
-              language === 'english' 
-                ? 'bg-[#D85622] text-white shadow-md' 
-                : 'text-[#0A1C36] hover:bg-[#F8F6F4]'
-            }`}
-          >
-            English
-          </button>
-          <button
-            onClick={toggleLanguage}
-            className={`px-6 py-2 rounded-full font-medium transition-all duration-200 ${
-              language === 'tamil' 
-                ? 'bg-[#D85622] text-white shadow-md' 
-                : 'text-[#0A1C36] hover:bg-[#F8F6F4]'
-            }`}
-          >
-            தமிழ்
-          </button>
-        </div>
-      </div>
-
       <p className="text-lg text-[#0A1C36]/70 max-w-4xl mx-auto">
-        {language === 'english' 
-          ? 'Dhanam Investment and Finance Pvt. Ltd. is committed to maintaining the highest standards of ethical conduct and professional integrity in all our business operations.'
-          : 'தனம் முதலீடு மற்றும் நிதி நிறுவனம் அனைத்து வணிக நடவடிக்கைகளிலும் உயர்ந்த நெறிமுறை தரங்களை பராமரிக்க உறுதிபூண்டுள்ளது.'
-        }
+        Dhanam Investment and Finance Pvt. Ltd. is committed to maintaining the highest standards of ethical conduct and professional integrity in all our business operations.
+        
       </p>
     </div>
   );
