@@ -18,9 +18,9 @@ export default function About() {
             {/* Company Overview */}
             <CompanyOverview />
 
-            {/* Leadership Section 
+            {/* Leadership Section*/} 
             <Leadership />
-            */}
+            
 
             {/* Vision & Mission */}
             <VisionMission />

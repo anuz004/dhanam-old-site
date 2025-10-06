@@ -137,7 +137,7 @@ export default function CompanyOverview() {
               }
             />
             <StatCard
-              number="15+"
+              number="10+"
               label="Years Experience"
               delay={300}
               icon={

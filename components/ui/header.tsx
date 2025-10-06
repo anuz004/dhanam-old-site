@@ -2,147 +2,149 @@
 
 import Link from "next/link";
 import Logo from "./logo";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 export default function Header() {
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => setIsScrolled(window.scrollY > 5);
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   return (
-  <header className="z-30 mt-2 w-full md:mt-5 sticky top-0 left-0 bg-transparent">
-      <div className="mx-auto max-w-[1500px] xl:px-4 sm:px-6">
-        <div className="relative flex h-16 items-center justify-between gap-3 rounded-2xl bg-[#D85622]/90 px-4 before:pointer-events-none before:absolute before:inset-0 before:rounded-[inherit] before:border before:border-transparent before:[background:linear-gradient(to_right,#4A4A4A,#708090,#4A4A4A)_border-box] before:[mask-composite:exclude_!important] before:[mask:linear-gradient(white_0_0)_padding-box,_linear-gradient(white_0_0)] after:absolute after:inset-0 after:-z-10 after:backdrop-blur-xs">
-          {/* Site branding */}
-          <div className="flex flex-1 items-center">
-            <Logo />
-          </div>
-
-          {/* Desktop navigation */}
-          <nav className="hidden md:flex flex-1 items-center justify-center">
-            <ul className="flex items-center gap-6">
-              <li>
-                <Link
-                  href="/"
-                  className="text-[#F8F6F4] hover:text-[#2C69E9] transition-colors duration-200 text-lg font-semibold"
-                >
-                  Home
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/about"
-                  className="text-[#F8F6F4] hover:text-[#2C69E9] transition-colors duration-200 text-lg font-semibold"
-                >
-                  About Us
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/policy"
-                  className="text-[#F8F6F4] hover:text-[#2C69E9] transition-colors duration-200 text-lg font-semibold"
-                >
-                  Policy
-                </Link>
-              </li>
-            </ul>
-          </nav>
-
-          {/* Desktop sign in links */}
-          <ul className="hidden md:flex flex-1 items-center justify-end gap-3">
-            <li>
-              <Link
-                href="/signin"
-                className="btn-sm relative bg-white py-[5px] text-black font-medium hover:bg-gray-100 transition-colors duration-200"
-              >
-                Sign In
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="/signup"
-                className="btn-sm relative bg-white py-[5px] text-black font-medium hover:bg-gray-100 transition-colors duration-200"
-              >
-                Register
-              </Link>
-            </li>
-          </ul>
-
-          {/* Mobile menu button */}
-          <div className="flex md:hidden">
-            <button
-              className="text-[#F8F6F4] hover:text-[#2C69E9] transition-all duration-200 p-1 hover:bg-white/10 rounded-lg transform hover:scale-110"
-              aria-label="Toggle mobile menu"
-              onClick={() => setMobileNavOpen(!mobileNavOpen)}
-            >
-              <svg
-                className="h-8 w-8 transition-transform duration-300 ease-in-out"
-                viewBox="0 0 24 24"
-                xmlns="http://www.w3.org/2000/svg"
-                style={{ transform: mobileNavOpen ? 'rotate(180deg)' : 'rotate(0deg)' }}
-              >
-                {!mobileNavOpen ? (
-                  <g className="transition-opacity duration-200">
-                    <path d="M4 6h16" stroke="currentColor" strokeWidth="2" strokeLinecap="round" className="transition-all duration-200"/>
-                    <path d="M4 12h16" stroke="currentColor" strokeWidth="2" strokeLinecap="round" className="transition-all duration-200"/>
-                    <path d="M4 18h16" stroke="currentColor" strokeWidth="2" strokeLinecap="round" className="transition-all duration-200"/>
-                  </g>
-                ) : (
-                  <g className="transition-opacity duration-200">
-                    <path d="M6 18L18 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" className="transition-all duration-200"/>
-                    <path d="M6 6l12 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" className="transition-all duration-200"/>
-                  </g>
-                )}
-              </svg>
-            </button>
-          </div>
+  <header className="fixed top-4 left-1/2 z-[9999] -translate-x-1/2 w-[75%] transition-all duration-500">
+      <div
+        className={`relative flex items-center justify-between h-20 px-6 md:px-10 rounded-3xl backdrop-blur-xl border transition-all duration-500 ${
+          isScrolled
+            ? "bg-white/85 border-white/50 shadow-[0_8px_30px_rgba(0,0,0,0.08)]"
+            : "bg-white/70 border-transparent shadow-[0_4px_20px_rgba(0,0,0,0.04)]"
+        }`}
+      >
+        {/* 🔥 Animated orange glow behind navbar */}
+        <div className="absolute inset-0 -z-10 overflow-hidden rounded-3xl">
+          <div className="absolute w-64 h-64 bg-[#D85622]/25 rounded-full blur-[120px] top-[-100px] left-[30%] animate-[float_14s_ease-in-out_infinite]" />
+          <div className="absolute w-72 h-72 bg-[#D85622]/20 rounded-full blur-[140px] bottom-[-100px] right-[30%] animate-[float-rev_18s_ease-in-out_infinite]" />
         </div>
 
-        {/* Mobile navigation */}
-        <div className={`md:hidden mt-2 transition-all duration-300 ease-in-out ${
-          mobileNavOpen 
-            ? 'opacity-100 max-h-96 translate-y-0' 
-            : 'opacity-0 max-h-0 -translate-y-2 pointer-events-none'
-        }`}>
-          <div className="rounded-2xl bg-[#D85622]/95 backdrop-blur-sm px-4 py-4 shadow-lg">
-            <nav className="space-y-3">
-              <Link
-                href="/"
-                className="block text-[#F8F6F4] hover:text-[#2C69E9] transition-all duration-200 text-lg font-semibold py-2 px-2 rounded-lg hover:bg-white/10 transform hover:translate-x-1"
-                onClick={() => setMobileNavOpen(false)}
-              >
-                Home
-              </Link>
-              <Link
-                href="/about"
-                className="block text-[#F8F6F4] hover:text-[#2C69E9] transition-all duration-200 text-lg font-semibold py-2 px-2 rounded-lg hover:bg-white/10 transform hover:translate-x-1"
-                onClick={() => setMobileNavOpen(false)}
-              >
-                About Us
-              </Link>
-              <Link
-                href="/policy"
-                className="block text-[#F8F6F4] hover:text-[#2C69E9] transition-all duration-200 text-lg font-semibold py-2 px-2 rounded-lg hover:bg-white/10 transform hover:translate-x-1"
-                onClick={() => setMobileNavOpen(false)}
-              >
-                Policy
-              </Link>
-              <div className="flex flex-col gap-2 pt-2 border-t border-[#F8F6F4]/20">
+        <style jsx>{`
+          @keyframes float {
+            0% {
+              transform: translate(0, 0);
+            }
+            50% {
+              transform: translate(25px, -25px);
+            }
+            100% {
+              transform: translate(0, 0);
+            }
+          }
+          @keyframes float-rev {
+            0% {
+              transform: translate(0, 0);
+            }
+            50% {
+              transform: translate(-25px, 25px);
+            }
+            100% {
+              transform: translate(0, 0);
+            }
+          }
+        `}</style>
+
+        {/* ✅ Logo */}
+        <div className="flex items-center flex-1">
+          <Logo />
+        </div>
+
+        {/* ✅ Center Navigation */}
+        <nav className="hidden md:flex flex-1 justify-center">
+          <ul className="flex items-center gap-10">
+            {[
+              { name: "Home", href: "/" },
+              { name: "About Us", href: "/about" },
+              { name: "Policy", href: "/policy" },
+            ].map((link) => (
+              <li key={link.name} className="relative group">
                 <Link
-                  href="/signin"
-                  className="btn-sm bg-white text-black font-medium hover:bg-gray-100 transition-all duration-200 text-center py-2 transform hover:scale-[1.02] hover:shadow-md"
-                  onClick={() => setMobileNavOpen(false)}
+                  href={link.href}
+                  className="text-[#1a1a1a] text-lg font-medium tracking-wide transition-all duration-300 group-hover:text-[#D85622]"
                 >
-                  Sign In
+                  {link.name}
                 </Link>
-                <Link
-                  href="/signup"
-                  className="btn-sm bg-white text-black font-medium hover:bg-gray-100 transition-all duration-200 text-center py-2 transform hover:scale-[1.02] hover:shadow-md"
-                  onClick={() => setMobileNavOpen(false)}
-                >
-                  Register
-                </Link>
-              </div>
-            </nav>
-          </div>
+                <span className="absolute left-0 bottom-0 h-[2px] w-0 bg-[#D85622] rounded-full transition-all duration-300 group-hover:w-full"></span>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        {/* ✅ Right Side Buttons */}
+        <div className="hidden md:flex flex-1 justify-end gap-4">
+          <Link
+            href="/signin"
+            className="text-[#1a1a1a] font-medium px-4 py-2 rounded-lg hover:text-[#D85622] transition-colors duration-200"
+          >
+            Sign In
+          </Link>
+          <Link
+            href="/signup"
+            className="bg-[#D85622] text-white px-5 py-2 rounded-full font-semibold shadow-[0_4px_14px_rgba(216,86,34,0.4)] hover:shadow-[0_6px_20px_rgba(216,86,34,0.5)] transition-all duration-300 hover:scale-[1.03]"
+          >
+            Register
+          </Link>
+        </div>
+
+        {/* ✅ Mobile Toggle */}
+        <div className="flex md:hidden">
+          <button
+            onClick={() => setMobileNavOpen(!mobileNavOpen)}
+            className="p-2 rounded-lg text-[#1a1a1a] hover:text-[#D85622] transition-colors duration-200"
+            aria-label="Toggle menu"
+          >
+            <svg
+              className="h-7 w-7"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth={2}
+              viewBox="0 0 24 24"
+            >
+              {mobileNavOpen ? (
+                <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
+              ) : (
+                <path strokeLinecap="round" strokeLinejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+              )}
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      {/* ✅ Mobile Menu */}
+      <div
+        className={`md:hidden overflow-hidden transition-all duration-500 ease-in-out mt-2 rounded-3xl ${
+          mobileNavOpen
+            ? "max-h-96 opacity-100 translate-y-0"
+            : "max-h-0 opacity-0 -translate-y-4"
+        }`}
+      >
+        <div className="bg-white/90 backdrop-blur-xl shadow-xl p-4 space-y-3 border border-white/40">
+          {[
+            { name: "Home", href: "/" },
+            { name: "About Us", href: "/about" },
+            { name: "Policy", href: "/policy" },
+            { name: "Sign In", href: "/signin" },
+            { name: "Register", href: "/signup" },
+          ].map((link) => (
+            <Link
+              key={link.name}
+              href={link.href}
+              className="block text-center text-[#1a1a1a] font-medium py-2 rounded-lg hover:bg-[#D85622]/10 transition-all"
+              onClick={() => setMobileNavOpen(false)}
+            >
+              {link.name}
+            </Link>
+          ))}
         </div>
       </div>
     </header>
