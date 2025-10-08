@@ -66,8 +66,8 @@ export default function Header() {
               { name: "Home", href: "/" },
               { name: "About Us", href: "/about" },
               { name: "Policy", href: "/policy" },
-              { name: "Investors", href: "/investors" },
-              {name: "Our Branches", href: "#"}
+              // { name: "Investors", href: "/investors" },
+              {name: "Our Branches", href: "/branch"}
             ].map((link) => (
               <li key={link.name} className="relative group">
                 <Link
@@ -135,7 +135,8 @@ export default function Header() {
             { name: "Home", href: "/" },
             { name: "About Us", href: "/about" },
             { name: "Policy", href: "/policy" },
-            { name: "Investors", href: "/investors" },
+            // { name: "Investors", href: "/investors" },
+            { name: "Our Branches", href: "/branch" },
             { name: "Sign In", href: "/signin" },
             { name: "Register", href: "/signup" },
           ].map((link) => (

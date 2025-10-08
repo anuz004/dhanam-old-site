@@ -85,7 +85,10 @@ export default function Leadership() {
     { name: "Dr. CA.G. Gokul", role: "Director", image: directorImage },
     { name: "Mr. Suren S", role: "Chief Executive Officer", image: ceoImage },
     { name: "Mr. Gunasekaran S", role: "Chief Operating Officer", image: cooImage },
-    { name: "Mr. Selvakumar D", role: "Chief Administrative Officer", image: caoImage }
+    { name: "Mr. Selvakumar D", role: "Chief Administrative Officer", image: caoImage },
+    { name: "Avinash Gopalakrishnan", role: "Director"},
+    { name: "Venkatraman Sankar", role: "Director" },
+    { name: "Govindarajan Gokul", role: "Director" }
   ];
 
   const coreLeadershipTeam = [
@@ -143,10 +146,19 @@ export default function Leadership() {
             </h3>
             <div className="w-24 h-1 bg-[#E9AD2C] mx-auto animate-scale-x"></div>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {leadershipTeam.map((leader, index) => (
-              <LeaderCard key={leader.name} name={leader.name} role={leader.role} image={leader.image} delay={index * 100} />
-            ))}
+          <div className="flex flex-col gap-8">
+            {/* First row - 4 members */}
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+              {leadershipTeam.slice(0, 4).map((leader, index) => (
+                <LeaderCard key={leader.name} name={leader.name} role={leader.role} image={leader.image} delay={index * 100} />
+              ))}
+            </div>
+            {/* Second row - 3 members centered */}
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-4xl mx-auto">
+              {leadershipTeam.slice(4).map((leader, index) => (
+                <LeaderCard key={leader.name} name={leader.name} role={leader.role} image={leader.image} delay={(index + 4) * 100} />
+              ))}
+            </div>
           </div>
         </div>
 
