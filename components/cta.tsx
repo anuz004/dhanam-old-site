@@ -22,16 +22,14 @@ export default function Cta() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Handle form submission here
     console.log('Form submitted:', formData);
-    // Close modal after submission
     setIsModalOpen(false);
-    // Reset form
     setFormData({ name: '', email: '', phone: '', message: '' });
   };
+
   return (
     <section className="relative overflow-hidden">
-      {/* Background with subtle gradient */}
+      {/* Background */}
       <div className="absolute inset-0 bg-gradient-to-br from-[#F8F6F4] via-[#F8F6F4] to-[#E9AD2C]/10"></div>
       
       <div className="max-w-6xl mx-auto px-4 sm:px-6 relative">
@@ -43,28 +41,17 @@ export default function Cta() {
             >
               Need personalized advice?
             </h2>
+
             <div className="mx-auto max-w-xs sm:flex sm:max-w-none sm:justify-center">
               <div data-aos="fade-up" data-aos-delay={400}>
+                {/* Golden Button */}
                 <button
-                  className="btn group mb-4 w-full bg-[#D85622] hover:bg-[#c74b1a] text-white shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-[1.02] sm:mb-0 sm:w-auto font-semibold px-8 py-4 rounded-lg"
+                  className="golden-button mb-4 w-full sm:w-auto font-semibold px-8 py-4 rounded-lg"
                   onClick={() => setIsModalOpen(true)}
                 >
-                  <span className="relative inline-flex items-center">
-                    Contact Us{' '}
-                    <span className="ml-2 transition-transform group-hover:translate-x-1">
-                      →
-                    </span>
-                  </span>
+                  Contact Us →
                 </button>
               </div>
-              {/* <div data-aos="fade-up" data-aos-delay={600}>
-                <a
-                  className="btn relative w-full bg-linear-to-b from-gray-800 to-gray-800/60 bg-[length:100%_100%] bg-[bottom] text-gray-300 before:pointer-events-none before:absolute before:inset-0 before:rounded-[inherit] before:border before:border-transparent before:[background:linear-gradient(to_right,var(--color-gray-800),var(--color-gray-700),var(--color-gray-800))_border-box] before:[mask-composite:exclude_!important] before:[mask:linear-gradient(white_0_0)_padding-box,_linear-gradient(white_0_0)] hover:bg-[length:100%_150%] sm:ml-4 sm:w-auto"
-                  href="#0"
-                >
-                  Schedule Demo
-                </a>
-              </div> */}
             </div>
           </div>
         </div>
@@ -179,6 +166,61 @@ export default function Cta() {
           </div>
         </div>
       )}
+
+      {/* Custom CSS for golden button */}
+      <style jsx>{`
+        .golden-button {
+          touch-action: manipulation;
+          display: inline-block;
+          outline: none;
+          font-family: inherit;
+          font-size: 1em;
+          box-sizing: border-box;
+          border: none;
+          border-radius: 0.3em;
+          height: 2.75em;
+          line-height: 2.5em;
+          text-transform: uppercase;
+          padding: 0 1.5em;
+          box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16),
+            0 3px 6px rgba(110, 80, 20, 0.4),
+            inset 0 -2px 5px 1px rgba(139, 66, 8, 1),
+            inset 0 -1px 1px 3px rgba(250, 227, 133, 1);
+          background-image: linear-gradient(
+            160deg,
+            #a54e07,
+            #b47e11,
+            #fef1a2,
+            #bc881b,
+            #a54e07
+          );
+          border: 1px solid #a55d07;
+          color: rgb(120, 50, 5);
+          text-shadow: 0 2px 2px rgba(250, 227, 133, 1);
+          cursor: pointer;
+          transition: all 0.2s ease-in-out;
+          background-size: 100% 100%;
+          background-position: center;
+        }
+
+        .golden-button:focus,
+        .golden-button:hover {
+          background-size: 150% 150%;
+          box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19),
+            0 6px 6px rgba(0, 0, 0, 0.23),
+            inset 0 -2px 5px 1px #b17d10,
+            inset 0 -1px 1px 3px rgba(250, 227, 133, 1);
+          border: 1px solid rgba(165, 93, 7, 0.6);
+          color: rgba(120, 50, 5, 0.8);
+        }
+
+        .golden-button:active {
+          box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16),
+            0 3px 6px rgba(110, 80, 20, 0.4),
+            inset 0 -2px 5px 1px #b17d10,
+            inset 0 -1px 1px 3px rgba(250, 227, 133, 1);
+        }
+      `}</style>
     </section>
   );
 }

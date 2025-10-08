@@ -15,7 +15,7 @@ export default function Header() {
   }, []);
 
   return (
-  <header className="fixed top-4 left-1/2 z-[9999] -translate-x-1/2 w-[75%] transition-all duration-500">
+  <header className="fixed top-4 left-1/2 z-[9999] -translate-x-1/2 w-[92%] transition-all duration-500">
       <div
         className={`relative flex items-center justify-between h-20 px-6 md:px-10 rounded-3xl backdrop-blur-xl border transition-all duration-500 ${
           isScrolled
@@ -55,17 +55,19 @@ export default function Header() {
         `}</style>
 
         {/* ✅ Logo */}
-        <div className="flex items-center flex-1">
+  <div className="flex items-center flex-1 basis-0">
           <Logo />
         </div>
 
         {/* ✅ Center Navigation */}
-        <nav className="hidden md:flex flex-1 justify-center">
+  <nav className="hidden md:flex flex-1 basis-0 justify-center">
           <ul className="flex items-center gap-10">
             {[
               { name: "Home", href: "/" },
               { name: "About Us", href: "/about" },
               { name: "Policy", href: "/policy" },
+              { name: "Investors", href: "/investors" },
+              {name: "Our Branches", href: "#"}
             ].map((link) => (
               <li key={link.name} className="relative group">
                 <Link
@@ -81,7 +83,7 @@ export default function Header() {
         </nav>
 
         {/* ✅ Right Side Buttons */}
-        <div className="hidden md:flex flex-1 justify-end gap-4">
+  <div className="hidden md:flex flex-1 basis-0 justify-end gap-4">
           <Link
             href="/signin"
             className="text-[#1a1a1a] font-medium px-4 py-2 rounded-lg hover:text-[#D85622] transition-colors duration-200"
@@ -133,6 +135,7 @@ export default function Header() {
             { name: "Home", href: "/" },
             { name: "About Us", href: "/about" },
             { name: "Policy", href: "/policy" },
+            { name: "Investors", href: "/investors" },
             { name: "Sign In", href: "/signin" },
             { name: "Register", href: "/signup" },
           ].map((link) => (
