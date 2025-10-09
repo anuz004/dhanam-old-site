@@ -23,6 +23,8 @@ const tamilNaduDistricts = [
     id: "coimbatore",
     x: 34,
     y: 46,
+    mobileX: 28,
+    mobileY: 47,
     districtName: "Coimbatore",
     details: "The 'Manchester of South India'; a major textile, engineering, and industrial center.",
     subLocations: [
@@ -65,6 +67,8 @@ const tamilNaduDistricts = [
     id: "tiruchirappalli",
     x: 52,
     y: 43,
+    mobileX: 54,
+    mobileY: 45,
     districtName: "Tiruchirappalli",
     details: "Rock Fort city and a key educational center; situated on the banks of the Kaveri river.",
     subLocations: [
@@ -75,6 +79,8 @@ const tamilNaduDistricts = [
     id: "tirunelveli",
     x: 41,
     y: 76,
+    mobileX: 38,
+    mobileY: 70,
     districtName: "Tirunelveli",
     details: "Agricultural district, known for its sweet Halwa and the Tamirabarani river.",
     subLocations: [
@@ -86,6 +92,8 @@ const tamilNaduDistricts = [
     id: "vellore",
     x: 55,
     y: 16,
+    mobileX: 58,
+    mobileY: 25,
     districtName: "Vellore",
     details: "Famous for the Vellore Fort, Christian Medical College (CMC), and manufacturing industries.",
     // subLocations: [
@@ -114,6 +122,8 @@ const tamilNaduDistricts = [
     id: "thoothukudi",
     x: 45,
     y: 72,
+    mobileX: 44,
+    mobileY: 66,
     districtName: "Thoothukudi",
     details: "A major port city, industrial region, and a gateway for pearl fishing (Tuticorin).",
     subLocations: [
@@ -193,24 +203,28 @@ const tamilNaduDistricts = [
   //     { name: "Kinathukadavu", description: "Known for its proximity to the Western Ghats and natural beauty." }
   //   ]
   // },
-  // {
-  //   id: "dindigul",
-  //   x: 43,
-  //   y: 51,
-  //   districtName: "Dindigul",
-  //   details: "Known for its lock manufacturing and the famous hill station Kodaikanal.",
-  //   subLocations: [
-  //     { name: "Ganapathy", description: "Major residential and commercial area; known for educational institutions and IT companies." },
-  //     { name: "Thondamuthur", description: "Industrial suburb; home to many textile mills and manufacturing units." },
-  //     { name: "Annur", description: "Agricultural town; known for its scenic beauty and traditional farming." },
-  //     { name: "Palladam", description: "Historic town; famous for its handloom weaving and textile industry." },
-  //     { name: "Kinathukadavu", description: "Known for its proximity to the Western Ghats and natural beauty." }
-  //   ]
-  // },
+  {
+    id: "dindigul",
+    x: 43,
+    y: 51,
+    mobileX: 41,
+    mobileY: 51,
+    districtName: "Dindigul",
+    details: "Known for its lock manufacturing and the famous hill station Kodaikanal.",
+    subLocations: [
+      { name: "Udumalaipettai", description: "Major residential and commercial area; known for educational institutions and IT companies." },
+      { name: "Madathukulam", description: "Industrial suburb; home to many textile mills and manufacturing units." },
+      { name: "Batlagundu", description: "Agricultural town; known for its scenic beauty and traditional farming." },
+      { name: "Sendurai", description: "Historic town; famous for its handloom weaving and textile industry." }
+      // { name: "Kinathukadavu", description: "Known for its proximity to the Western Ghats and natural beauty." }
+    ]
+  },
   {
     id: "erode",
     x: 39,
     y: 35,
+    mobileX: 35,
+    mobileY: 39,
     districtName: "Erode",
     details: "Major trading center for turmeric and textiles; known for handloom and power loom industries.",
     subLocations: [
@@ -251,6 +265,8 @@ const tamilNaduDistricts = [
     id: "karur",
     x: 45,
     y: 44,
+    mobileX: 44,
+    mobileY: 46,
     districtName: "Karur",
     details: "Known as a major exporter of home textiles and bus body building.",
     subLocations: [
@@ -261,6 +277,8 @@ const tamilNaduDistricts = [
     id: "krishnagiri",
     x: 43,
     y: 22,
+    mobileX: 45,
+    mobileY: 28,
     districtName: "Krishnagiri",
     details: "Famous for mango cultivation and the industrial town of Hosur.",
     subLocations: [
@@ -300,6 +318,8 @@ const tamilNaduDistricts = [
     id: "namakkal",
     x: 45,
     y: 39,
+    mobileX: 45,
+    mobileY: 42,
     districtName: "Namakkal",
     details: "Leading center for poultry farming (Egg City) and truck body building.",
     subLocations: [
@@ -397,6 +417,8 @@ const tamilNaduDistricts = [
     id: "tenkasi",
     x: 39,
     y: 69,
+    mobileX: 35,
+    mobileY: 64,
     districtName: "Tenkasi",
     details: "Known as the 'Spa of the South'; famous for its waterfalls and temples, carved out in 2019.",
     subLocations: [
@@ -410,6 +432,8 @@ const tamilNaduDistricts = [
     id: "theni",
     x: 39,
     y: 58,
+    mobileX: 35,
+    mobileY: 56,
     districtName: "Theni",
     details: "Major production center for cotton, chili, and cardamom; popular for Cumbum Valley.",
     subLocations: [
@@ -505,6 +529,8 @@ const tamilNaduDistricts = [
     id: "virudhunagar",
     x: 43,
     y: 64,
+    mobileX: 40,
+    mobileY: 60,
     districtName: "Virudhunagar",
     details: "Known for its firecracker and printing industries; major producer of chili and cotton.",
     subLocations: [
@@ -519,22 +545,11 @@ export default function TamilNaduMapExample() {
   return (
     <div className="min-h-screen bg-gray-50 py-8">
       <div className="container mx-auto px-4">
-        <h1 className="text-3xl font-bold text-center mb-8 text-gray-800">
-          Tamil Nadu Districts Map
-        </h1>
-        <p className="text-center text-gray-600 mb-8 max-w-2xl mx-auto">
-          Click on the pins to explore different districts of Tamil Nadu and learn more about them.
-        </p>
-        
-        <TamilNaduMapWithPins
-          mapImage="/images/branch/tamilnaduMap.png"
-          pins={tamilNaduDistricts}
-        />
-        
-        <div className="mt-8 text-center">
-          <p className="text-sm text-gray-500">
-            Interactive map showing major districts of Tamil Nadu
-          </p>
+        <div className="mt-24">
+          <TamilNaduMapWithPins
+            mapImage="/images/branch/tamilnaduMap.png"
+            pins={tamilNaduDistricts}
+          />
         </div>
       </div>  
     </div>
