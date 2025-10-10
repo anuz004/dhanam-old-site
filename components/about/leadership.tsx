@@ -32,37 +32,50 @@ function LeaderCard({ name, role, image, delay = 0 }: LeaderCardProps) {
   }, [delay]);
 
   return (
-    <div 
+    <div
       ref={cardRef}
-      className={`bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-700 hover:-translate-y-1 overflow-hidden border border-[#E9AD2C]/10 transform ${
-        isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-      }`}>
-      <div className="relative h-[400px] bg-gradient-to-br from-[#F8F6F4] to-white p-4 flex items-center justify-center">
+      className={`bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-700 hover:-translate-y-1 overflow-hidden border border-[#E9AD2C]/10 transform flex flex-col ${
+        isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+      } h-[460px] sm:h-[480px] md:h-[500px] lg:h-[520px]`}
+    >
+      {/* Image Section */}
+      <div
+        className="relative w-full flex items-center justify-center bg-gradient-to-br from-[#F8F6F4] to-white"
+        style={{ height: "60%" }}
+      >
         {image ? (
           <div className="relative w-full h-full overflow-hidden rounded-xl">
-            <Image 
-              src={image} 
-              alt={name} 
-              className="object-cover" 
+            <Image
+              src={image}
+              alt={name}
+              className="object-cover"
               fill
-              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-              style={{
-                objectPosition: "center 15%"
-              }}
+              sizes="(max-width: 768px) 100vw, 33vw"
+              style={{ objectPosition: "center 15%" }}
               priority
             />
           </div>
         ) : (
           <div className="w-full h-full bg-gradient-to-br from-gray-200 to-gray-100 rounded-xl flex items-center justify-center">
-            <svg className="w-16 h-16 text-gray-400" fill="currentColor" viewBox="0 0 20 20">
-              <path fillRule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clipRule="evenodd" />
+            <svg
+              className="w-16 h-16 text-gray-400"
+              fill="currentColor"
+              viewBox="0 0 20 20"
+            >
+              <path
+                fillRule="evenodd"
+                d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z"
+                clipRule="evenodd"
+              />
             </svg>
           </div>
         )}
       </div>
-      <div className="p-6 text-center">
+
+      {/* Text Section */}
+      <div className="flex-1 flex flex-col justify-center text-center p-6">
         <h3 className="text-xl font-bold text-[#0A1C36] mb-2">{name}</h3>
-        <p className="text-[#E9AD2C] font-semibold">{role}</p>
+        <p className="text-[#4A4A4A]">{role}</p>
       </div>
     </div>
   );
@@ -86,34 +99,48 @@ export default function Leadership() {
     { name: "Mr. Suren S", role: "Chief Executive Officer", image: ceoImage },
     { name: "Mr. Gunasekaran S", role: "Chief Operating Officer", image: cooImage },
     { name: "Mr. Selvakumar D", role: "Chief Administrative Officer", image: caoImage },
-    { name: "Avinash Gopalakrishnan", role: "Director"},
+    { name: "Avinash Gopalakrishnan", role: "Director" },
     { name: "Venkatraman Sankar", role: "Director" },
-    { name: "Govindarajan Gokul", role: "Director" }
+    { name: "Govindarajan Gokul", role: "Director" },
   ];
 
   const coreLeadershipTeam = [
     { name: "Mr. Sridhar M P", role: "Vice President Business", image: vpbSridharImage },
-    { name: "Mr. Gowtham  D S", role: "Vice President Business", image: vpbGowthamImage },
+    { name: "Mr. Gowtham D S", role: "Vice President Business", image: vpbGowthamImage },
     { name: "Mr. Prem Karnan", role: "Vice President Technology", image: vptPremImage },
     { name: "Ms. Sabarishni Krishnakumar", role: "Associate Vice President", image: avpSabarishniImage },
     { name: "Mr. Eashwar Ram K", role: "Associate Vice President", image: avpEashwarImage },
-    { name: "Mr. Sarun Sanjay", role: "Associate Vice President", image: avpSarunImage }
+    { name: "Mr. Sarun Sanjay", role: "Associate Vice President", image: avpSarunImage },
   ];
 
   return (
-    <div className="py-16 md:py-24" style={{ backgroundColor: '#F8F6F4' }}>
+    <div className="py-16 md:py-24" style={{ backgroundColor: "#F8F6F4" }}>
       <style jsx>{`
         @keyframes fadeIn {
-          from { opacity: 0; }
-          to { opacity: 1; }
+          from {
+            opacity: 0;
+          }
+          to {
+            opacity: 1;
+          }
         }
         @keyframes slideUp {
-          from { opacity: 0; transform: translateY(30px); }
-          to { opacity: 1; transform: translateY(0); }
+          from {
+            opacity: 0;
+            transform: translateY(30px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
         }
         @keyframes scaleX {
-          from { transform: scaleX(0); }
-          to { transform: scaleX(1); }
+          from {
+            transform: scaleX(0);
+          }
+          to {
+            transform: scaleX(1);
+          }
         }
         .animate-fade-in {
           animation: fadeIn 1s ease-out;
@@ -128,12 +155,17 @@ export default function Leadership() {
           transform-origin: center;
         }
       `}</style>
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
+        {/* Title Section */}
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-extrabold text-[#0A1C36] mb-4 animate-slide-up">
             Our Leadership
           </h2>
-          <p className="text-xl text-[#4A4A4A] max-w-3xl mx-auto animate-slide-up" style={{animationDelay: '0.2s'}}>
+          <p
+            className="text-xl text-[#4A4A4A] max-w-3xl mx-auto animate-slide-up"
+            style={{ animationDelay: "0.2s" }}
+          >
             Meet the experienced professionals driving our vision and growth
           </p>
         </div>
@@ -146,19 +178,17 @@ export default function Leadership() {
             </h3>
             <div className="w-24 h-1 bg-[#E9AD2C] mx-auto animate-scale-x"></div>
           </div>
-          <div className="flex flex-col gap-8">
-            {/* First row - 4 members */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-              {leadershipTeam.slice(0, 4).map((leader, index) => (
-                <LeaderCard key={leader.name} name={leader.name} role={leader.role} image={leader.image} delay={index * 100} />
-              ))}
-            </div>
-            {/* Second row - 3 members centered */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-4xl mx-auto">
-              {leadershipTeam.slice(4).map((leader, index) => (
-                <LeaderCard key={leader.name} name={leader.name} role={leader.role} image={leader.image} delay={(index + 4) * 100} />
-              ))}
-            </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
+            {leadershipTeam.map((leader, index) => (
+              <LeaderCard
+                key={leader.name}
+                name={leader.name}
+                role={leader.role}
+                image={leader.image}
+                delay={index * 100}
+              />
+            ))}
           </div>
         </div>
 
@@ -170,9 +200,16 @@ export default function Leadership() {
             </h3>
             <div className="w-24 h-1 bg-[#D85622] mx-auto animate-scale-x"></div>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
             {coreLeadershipTeam.map((leader, index) => (
-              <LeaderCard key={leader.name} name={leader.name} role={leader.role} image={leader.image} delay={index * 150} />
+              <LeaderCard
+                key={leader.name}
+                name={leader.name}
+                role={leader.role}
+                image={leader.image}
+                delay={index * 150}
+              />
             ))}
           </div>
         </div>
