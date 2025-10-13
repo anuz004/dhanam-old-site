@@ -37,8 +37,8 @@
 	}
 	,
 	"/images/BOD/MR.selvaraj.jpeg": {
-		"public_id": "MR.selvaraj_wemyjm",
-		"secure_url": "https://res.cloudinary.com/dphxdgu4n/image/upload/v1760341701/MR.selvaraj_wemyjm.jpg"
+		"public_id": "MR.selvaraj_mguuen",
+		"secure_url": "https://res.cloudinary.com/dphxdgu4n/image/upload/v1760346059/MR.selvaraj_mguuen.jpg"
 	},
 	"/images/BOD/Mr.Avinash Gopalakrishnan.jpeg": {
 		"public_id": "Mr.Avinash_Gopalakrishnan_z09ago",
@@ -55,5 +55,45 @@
 	"/images/BOD/Mr.SivashanmughamP.png": {
 		"public_id": "Mr.SivashanmughamP_dbljk5",
 		"secure_url": "https://res.cloudinary.com/dphxdgu4n/image/upload/v1760340905/Mr.SivashanmughamP_dbljk5.png"
+	}
+	,
+	"/images/govcomplaint.jpeg": {
+		"public_id": "govcomplaint_pgt4v9",
+		"secure_url": "https://res.cloudinary.com/dphxdgu4n/image/upload/v1760343170/govcomplaint_pgt4v9.jpg"
+	},
+	"/images/RBI.png": {
+		"public_id": "RBI_rvn3ws",
+		"secure_url": "https://res.cloudinary.com/dphxdgu4n/image/upload/v1760343172/RBI_rvn3ws.png"
+	}
+	,
+	"/images/audit_and_governance.png": {
+		"public_id": "audit_and_governance_m7ono9",
+		"secure_url": "https://res.cloudinary.com/dphxdgu4n/image/upload/v1760344247/audit_and_governance_m7ono9.jpg"
+	},
+	"/images/NDC.png": {
+		"public_id": "NDC_yw4nrc",
+		"secure_url": "https://res.cloudinary.com/dphxdgu4n/image/upload/v1760345289/NDC_yw4nrc.png"
+	},
+	"/images/LPA.png": {
+		"public_id": "LPA_scz3sv",
+		"secure_url": "https://res.cloudinary.com/dphxdgu4n/image/upload/v1760345289/LPA_scz3sv.png"
+	},
+	"/images/Gold_loan.png": {
+		"public_id": "Gold_loan_sgsgse",
+		"secure_url": "https://res.cloudinary.com/dphxdgu4n/image/upload/v1760345289/Gold_loan_sgsgse.png"
+	},
+	"/images/logo.png":{
+		"public_id": "logo_ksvtlf",
+		"secure_url": "https://res.cloudinary.com/dphxdgu4n/image/upload/v1760344714/logo_ksvtlf.png"
+	}
+,
+	"/images/branch/tamilnadu-map.png": {
+		"public_id": "branch_tamilnaduMap_1",
+		"secure_url": "https://res.cloudinary.com/dphxdgu4n/image/upload/v1760347537/tamilnaduMap_bobqh6.png"
+	}
+,
+	"/images/BOD/Mr._Selvakumar_D.png": {
+		"public_id": "Mr._Selvakumar_D_jvnhnc",
+		"secure_url": "https://res.cloudinary.com/dphxdgu4n/image/upload/v1760340858/Mr._Selvakumar_D_jvnhnc.png"
 	}
 }

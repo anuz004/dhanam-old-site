@@ -1,4 +1,5 @@
 import Image from "next/image";
+import cloudinaryMapping from "../../lib/getCloudinaryMapping";
 
 interface CertificationItemProps {
   readonly title: string;
@@ -55,21 +56,21 @@ export default function Certifications() {
     {
       title: 'RBI Licensed NBFC',
       description: 'Licensed and registered as a Non-Banking Financial Company with the Reserve Bank of India, ensuring regulatory compliance and operational excellence.',
-      imageSrc: '/images/RBI.png',
+  imageSrc: cloudinaryMapping['/images/RBI.png']?.secure_url || '/images/RBI.png',
       color: 'gold' as const,
       delay: 200
     },
     {
       title: 'Government Compliant',
       description: 'Fully compliant with all Government of India financial regulations, maintaining transparency and adhering to statutory requirements.',
-      imageSrc: '/images/govcomplaint.jpeg',
+      imageSrc: cloudinaryMapping['/images/govcomplaint.jpeg']?.secure_url || '/images/govcomplaint.jpeg',
       color: 'navy' as const,
       delay: 300
     },
     {
       title: 'Audit & Governance',
       description: 'Maintaining the highest standards of auditing, governance, and ethical business practices with regular compliance monitoring.',
-      imageSrc: '/images/audit_and_governance.png',
+      imageSrc: cloudinaryMapping['/images/audit_and_governance.png']?.secure_url || '/images/audit_and_governance.png',
       color: 'slate' as const,
       delay: 400
     }

@@ -6,10 +6,10 @@ export default function AboutHero() {
       </div>
       <div className="text-center mb-3">
         <h1
-          className="animate-[gradient-left_6s_linear_infinite] bg-[linear-gradient(to_right,var(--color-deep-navy-blue),var(--color-rich-gold),var(--color-primary-text),var(--color-muted-slate-blue),var(--color-deep-navy-blue))] bg-[length:200%_auto] bg-clip-text font-nacelle text-3xl font-semibold text-transparent md:text-4xl lg:text-5xl"
-          data-aos="fade-up"
-          data-aos-delay={200}
-        >
+              className="animate-[gradient_6s_linear_infinite] bg-[linear-gradient(to_right,var(--color-deep-navy-blue),var(--color-rich-gold),var(--color-primary-text),var(--color-muted-slate-blue),var(--color-deep-navy-blue))] bg-[length:200%_auto] bg-clip-text font-nacelle text-3xl font-semibold text-transparent md:text-4xl lg:text-5xl"
+              data-aos="fade-up"
+              data-aos-delay={200}
+            >
           Simple loans, quick financial solutions
         </h1>
       </div>

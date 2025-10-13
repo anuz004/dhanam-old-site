@@ -1,6 +1,7 @@
 "use client";
 
 import TamilNaduMapWithPins from "./TamilNaduMapWithPins";
+import cloudinaryMapping from "../../lib/getCloudinaryMapping";
 
 // Example Tamil Nadu districts data with approximate coordinates
 const tamilNaduDistricts = [
@@ -547,7 +548,7 @@ export default function TamilNaduMapExample() {
       <div className="container mx-auto px-4">
         <div className="mt-24">
           <TamilNaduMapWithPins
-            mapImage="https://res.cloudinary.com/dphxdgu4n/image/upload/v1/branch/tamilnaduMap"
+            mapImage={cloudinaryMapping['/images/branch/tamilnadu-map.png']?.secure_url || "https://res.cloudinary.com/dphxdgu4n/image/upload/v1/branch/tamilnaduMap"}
             pins={tamilNaduDistricts}
           />
         </div>

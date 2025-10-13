@@ -1,4 +1,5 @@
 import FaviconImage from "@/public/images/logo.png";
+import cloudinaryMapping from "../lib/getCloudinaryMapping";
 
 export default function HeroHome() {
   return (
@@ -14,7 +15,7 @@ export default function HeroHome() {
             data-aos-delay={100}
           >
             <img
-              src={FaviconImage.src}
+              src={cloudinaryMapping['/images/logo.png']?.secure_url || FaviconImage.src}
               alt="Dhanam Investment and Finance Logo"
               className="w-[600px] h-[420px] object-contain max-w-full h-auto"
             />

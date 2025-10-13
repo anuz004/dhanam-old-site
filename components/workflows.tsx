@@ -3,6 +3,7 @@ import WorflowImg01 from "@/public/images/Gold_loan.png";
 import WorflowImg02 from "@/public/images/LPA.png";
 import WorflowImg03 from "@/public/images/NDC.png";
 import Spotlight from "@/components/spotlight";
+import cloudinaryMapping from "../lib/getCloudinaryMapping";
 
 export default function Workflows() {
   return (
@@ -52,7 +53,7 @@ export default function Workflows() {
                 {/* Image */}
                 <Image
                   className="inline-flex"
-                  src={WorflowImg01}
+                  src={cloudinaryMapping['/images/Gold_loan.png']?.secure_url || WorflowImg01}
                   width={350}
                   height={288}
                   alt="Workflow 01"
@@ -99,7 +100,7 @@ export default function Workflows() {
                 {/* Image */}
                 <Image
                   className="inline-flex"
-                  src={WorflowImg02}
+                  src={cloudinaryMapping['/images/LPA.png']?.secure_url || WorflowImg02}
                   width={350}
                   height={288}
                   alt="Workflow 02"
@@ -146,7 +147,7 @@ export default function Workflows() {
                 {/* Image */}
                 <Image
                   className="inline-flex"
-                  src={WorflowImg03}
+                  src={cloudinaryMapping['/images/NDC.png']?.secure_url || WorflowImg03}
                   width={350}
                   height={288}
                   alt="Workflow 03"

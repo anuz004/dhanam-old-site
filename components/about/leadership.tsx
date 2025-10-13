@@ -1,8 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import mapping from "../../lib/cloudinary-mapping.json";
-const cloudinaryMapping: Record<string, any> = mapping as any;
+import cloudinaryMapping from "../../lib/getCloudinaryMapping";
 import { useEffect, useRef, useState } from "react";
 
 interface LeaderCardProps {
@@ -97,7 +96,7 @@ export default function Leadership() {
   const avpSabarishniImage = cloudinaryMapping["/images/BOD/Ms._Sabarishni_Krishnakumar.png"]?.secure_url || "/images/BOD/Ms._Sabarishni_Krishnakumar.png";
   const avpEashwarImage = cloudinaryMapping["/images/BOD/MR._Eashwar_Ram_K.jpg"]?.secure_url || "/images/BOD/MR._Eashwar_Ram_K.jpg";
   const avpSarunImage = cloudinaryMapping["/images/BOD/Mr._Sarun_Sanjay.png"]?.secure_url || "/images/BOD/Mr._Sarun_Sanjay.png";
-  
+
   const selvarajImage = cloudinaryMapping["/images/BOD/MR.selvaraj.jpeg"]?.secure_url || "/images/BOD/MR.selvaraj.jpeg";
   const dirAviImage = cloudinaryMapping["/images/BOD/Mr.Avinash Gopalakrishnan.jpeg"]?.secure_url || "/images/BOD/Mr.Avinash Gopalakrishnan.jpeg";
   const dirVenkatImage = cloudinaryMapping["/images/BOD/Mr.Sankar_Venkataraman.jpeg"]?.secure_url || "/images/BOD/Mr.Sankar_Venkataraman.jpeg";
@@ -120,7 +119,7 @@ export default function Leadership() {
   const coreLeadershipTeam = [
     { name: "Mr. Sridhar M P", role: "Vice President Business", image: vpbSridharImage },
     { name: "Mr. Gowtham D S", role: "Vice President Business", image: vpbGowthamImage },
-    { name: "Ms. Selvaraj", role: "Vice President Business" , image: selvarajImage },
+    { name: "Mr. Selvaraj", role: "Vice President Business" , image: selvarajImage },
     { name: "Mr. Prem Karnan", role: "Vice President Technology", image: vptPremImage },
     { name: "Mr. Eashwar Ram K", role: "Associate Vice President", image: avpEashwarImage },
     { name: "Ms. Sabarishni Krishnakumar", role: "Associate Vice President", image: avpSabarishniImage },
