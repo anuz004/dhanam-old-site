@@ -41,7 +41,7 @@ function LeaderCard({ name, role, image, delay = 0 }: LeaderCardProps) {
       {/* Image Section */}
       <div
         className="relative w-full flex items-center justify-center bg-gradient-to-br from-[#F8F6F4] to-white"
-        style={{ height: "60%" }}
+        style={{ height: "70%" }}
       >
         {image ? (
           <div className="relative w-full h-full overflow-hidden rounded-xl">
@@ -93,24 +93,36 @@ export default function Leadership() {
   const avpSabarishniImage = "/images/BOD/Ms._Sabarishni_Krishnakumar.png";
   const avpEashwarImage = "/images/BOD/MR._Eashwar_Ram_K.jpg";
   const avpSarunImage = "/images/BOD/Mr._Sarun_Sanjay.png";
+  const selvarajImage = "/images/BOD/MR.selvaraj.jpeg";
+  const dirAviImage = "/images/BOD/Mr.Avinash Gopalakrishnan.jpeg";
+  const dirVenkatImage = "/images/BOD/Mr.Sankar_Venkataraman.jpeg";
+  const secsomaInage  = "/images/BOD/Mr.Somansundaram.jpeg";
+  const secsivasanImage = "/images/BOD/Mr.SivashanmughamP.png";
 
   const leadershipTeam = [
     { name: "Dr. CA.G. Gokul", role: "Director", image: directorImage },
     { name: "Mr. Suren S", role: "Chief Executive Officer", image: ceoImage },
     { name: "Mr. Gunasekaran S", role: "Chief Operating Officer", image: cooImage },
     { name: "Mr. Selvakumar D", role: "Chief Administrative Officer", image: caoImage },
-    { name: "Avinash Gopalakrishnan", role: "Director" },
-    { name: "Venkatraman Sankar", role: "Director" },
-    { name: "Govindarajan Gokul", role: "Director" },
+    { name: "Avinash Gopalakrishnan", role: "Director" , image: dirAviImage },
+    { name: "Venkatraman Sankar", role: "Director", image: dirVenkatImage },
   ];
 
   const coreLeadershipTeam = [
     { name: "Mr. Sridhar M P", role: "Vice President Business", image: vpbSridharImage },
     { name: "Mr. Gowtham D S", role: "Vice President Business", image: vpbGowthamImage },
+    { name: "Ms. Selvaraj", role: "Vice President Business" , image: selvarajImage },
     { name: "Mr. Prem Karnan", role: "Vice President Technology", image: vptPremImage },
-    { name: "Ms. Sabarishni Krishnakumar", role: "Associate Vice President", image: avpSabarishniImage },
     { name: "Mr. Eashwar Ram K", role: "Associate Vice President", image: avpEashwarImage },
+    { name: "Ms. Sabarishni Krishnakumar", role: "Associate Vice President", image: avpSabarishniImage },
     { name: "Mr. Sarun Sanjay", role: "Associate Vice President", image: avpSarunImage },
+    
+  ];
+
+  const companySecratory = [
+    { name: "Mr. Somansundaram", role: "Company Secretary" , image: secsomaInage },
+    { name: "Mr. Sivashanmugham P", role: "Chief Advisor", image: secsivasanImage },
+    
   ];
 
   return (
@@ -192,8 +204,37 @@ export default function Leadership() {
           </div>
         </div>
 
+        {/* Company Secretary Section */}
+<div className="mb-20">
+  <div className="text-center mb-12">
+    <h3 className="text-3xl font-bold text-[#0A1C36] mb-4 animate-slide-up">
+      Company Secretary
+    </h3>
+    <div className="w-24 h-1 bg-[#E9AD2C] mx-auto animate-scale-x"></div>
+  </div>
+
+  {/* KEY CHANGE: 
+    1. 'flex': Enables flexbox.
+    2. 'justify-center': Centers items horizontally regardless of count.
+    3. 'flex-wrap': Allows items to wrap onto the next line if the screen is too small.
+    4. 'gap-8': Adds spacing between the cards (adjust as needed).
+  */}
+  <div className="flex justify-center items-stretch flex-wrap gap-8">
+    {companySecratory.map((leader, index) => (
+      <div key={leader.name} className="w-full max-w-sm">
+        <LeaderCard
+          name={leader.name}
+          role={leader.role}
+          image={leader.image}
+          delay={index * 100}
+        />
+      </div>
+    ))}
+  </div>
+</div>
+
         {/* Core Leadership Team Section */}
-        <div>
+        <div className="mb-20">
           <div className="text-center mb-12">
             <h3 className="text-3xl font-bold text-[#0A1C36] mb-4 animate-slide-up">
               Core Leadership Team
@@ -201,15 +242,18 @@ export default function Leadership() {
             <div className="w-24 h-1 bg-[#D85622] mx-auto animate-scale-x"></div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
+          {/* KEY CHANGE: Use Flexbox for Centering and Wrapping */}
+          <div className="flex flex-wrap justify-center gap-8 items-stretch">
             {coreLeadershipTeam.map((leader, index) => (
-              <LeaderCard
-                key={leader.name}
-                name={leader.name}
-                role={leader.role}
-                image={leader.image}
-                delay={index * 150}
-              />
+              // Wrap the LeaderCard in a div to control its responsive width
+              <div key={leader.name} className="w-full max-w-sm sm:max-w-md lg:max-w-xs">
+                <LeaderCard
+                  name={leader.name}
+                  role={leader.role}
+                  image={leader.image}
+                  delay={index * 150}
+                />
+              </div>
             ))}
           </div>
         </div>
