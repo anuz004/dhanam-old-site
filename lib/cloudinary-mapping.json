@@ -35,4 +35,25 @@
 		"public_id": "Dr._CA.G._Gokul_nb4sk5",
 		"secure_url": "https://res.cloudinary.com/dphxdgu4n/image/upload/v1760338083/Dr._CA.G._Gokul_nb4sk5.jpg"
 	}
+	,
+	"/images/BOD/MR.selvaraj.jpeg": {
+		"public_id": "MR.selvaraj_wemyjm",
+		"secure_url": "https://res.cloudinary.com/dphxdgu4n/image/upload/v1760341701/MR.selvaraj_wemyjm.jpg"
+	},
+	"/images/BOD/Mr.Avinash Gopalakrishnan.jpeg": {
+		"public_id": "Mr.Avinash_Gopalakrishnan_z09ago",
+		"secure_url": "https://res.cloudinary.com/dphxdgu4n/image/upload/v1760340863/Mr.Avinash_Gopalakrishnan_z09ago.png"
+	},
+	"/images/BOD/Mr.Sankar_Venkataraman.jpeg": {
+		"public_id": "Mr.Sankar_Venkataraman_xmfjff",
+		"secure_url": "https://res.cloudinary.com/dphxdgu4n/image/upload/v1760340886/Mr.Sankar_Venkataraman_xmfjff.png"
+	},
+	"/images/BOD/Mr.Somansundaram.jpeg": {
+		"public_id": "Mr.Somansundaram_vjpmve",
+		"secure_url": "https://res.cloudinary.com/dphxdgu4n/image/upload/v1760340895/Mr.Somansundaram_vjpmve.png"
+	},
+	"/images/BOD/Mr.SivashanmughamP.png": {
+		"public_id": "Mr.SivashanmughamP_dbljk5",
+		"secure_url": "https://res.cloudinary.com/dphxdgu4n/image/upload/v1760340905/Mr.SivashanmughamP_dbljk5.png"
+	}
 }
