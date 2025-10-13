@@ -18,7 +18,7 @@ export default function Logo() {
           background: "linear-gradient(180deg, #FFFFFF, #FBF9F6)",
         }}
       >
-        {/* Subtle decorative glow */}
+        {/* subtle decorative glow behind the white border */}
         <div
           aria-hidden
           className="absolute -z-10 rounded-full"
@@ -34,7 +34,7 @@ export default function Logo() {
 
         <Image
           src="/images/logoonly-notext.jpeg"
-          alt="Dhanam Finance circular logo"
+          alt="Dhanam Finance Logo"
           width={64}
           height={64}
           className="rounded-full object-cover transition-transform duration-500 group-hover:rotate-6"
@@ -44,48 +44,36 @@ export default function Logo() {
       </div>
 
       {/* Logo Text */}
-      <div className="flex flex-col leading-tight relative">
-        <span
-          className="text-3xl font-extrabold uppercase tracking-wide bg-gradient-to-r from-[#1E3A8A] via-[#FFD700] to-[#1E3A8A] bg-clip-text text-transparent animate-shimmer pulse-glow"
-          style={{
-            fontFamily:
-              'Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif',
-            backgroundSize: "300% auto",
-            // NO backgroundPosition here — it's controlled by animation
-          }}
-        >
+      <div className="flex flex-col">
+        <span className="logo-text">
           DHANAM
         </span>
       </div>
 
       <style jsx>{`
-        /* Animate the background-position */
+        .logo-text {
+          font-family: Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
+          font-weight: 800;
+          font-size: 1.875rem; /* text-3xl */
+          text-transform: uppercase;
+          letter-spacing: 0.1em;
+          background: linear-gradient(to right, #1E3A8A, #FFD700, #1E3A8A);
+          background-size: 300% 100%;
+          background-clip: text;
+          -webkit-background-clip: text;
+          color: transparent;
+          animation: shimmer 4s ease-in-out infinite;
+          text-shadow: 0 0 6px rgba(255, 215, 0, 0.3);
+          display: inline-block;
+        }
+
         @keyframes shimmer {
           0% {
-            background-position: -150% 0;
+            background-position: 0% 50%;
           }
           100% {
-            background-position: 150% 0;
+            background-position: 200% 50%;
           }
-        }
-
-        .animate-shimmer {
-          animation: shimmer 4s ease-in-out infinite;
-          /* background-position starts automatically from keyframes */
-          background-size: 300% auto; /* Ensure big enough for animation */
-        }
-
-        @keyframes pulse {
-          0%, 100% {
-            text-shadow: 0 0 6px rgba(255, 215, 0, 0.2);
-          }
-          50% {
-            text-shadow: 0 0 12px rgba(255, 215, 0, 0.5);
-          }
-        }
-
-        .pulse-glow {
-          animation: pulse 4s ease-in-out infinite;
         }
       `}</style>
     </Link>
