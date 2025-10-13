@@ -18,7 +18,7 @@ export default function Logo() {
           background: "linear-gradient(180deg, #FFFFFF, #FBF9F6)",
         }}
       >
-        {/* subtle decorative glow behind the white border */}
+        {/* Subtle decorative glow */}
         <div
           aria-hidden
           className="absolute -z-10 rounded-full"
@@ -34,56 +34,58 @@ export default function Logo() {
 
         <Image
           src="/images/logoonly-notext.jpeg"
-          alt="Dhanam Finance Logo"
+          alt="Dhanam Finance circular logo"
           width={64}
           height={64}
           className="rounded-full object-cover transition-transform duration-500 group-hover:rotate-6"
           style={{ background: "transparent" }}
+          priority
         />
       </div>
 
       {/* Logo Text */}
-      <div className="flex flex-col">
+      <div className="flex flex-col leading-tight relative">
         <span
-          className="text-3xl font-extrabold leading-tight text-[#FFD700] uppercase tracking-wide"
-          style={{ fontFamily: 'Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif' }}
+          className="text-3xl font-extrabold uppercase tracking-wide bg-gradient-to-r from-[#1E3A8A] via-[#FFD700] to-[#1E3A8A] bg-clip-text text-transparent animate-shimmer pulse-glow"
+          style={{
+            fontFamily:
+              'Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif',
+            backgroundSize: "300% auto",
+            // NO backgroundPosition here — it's controlled by animation
+          }}
         >
           DHANAM
         </span>
       </div>
 
       <style jsx>{`
+        /* Animate the background-position */
         @keyframes shimmer {
           0% {
-            background-position: 0% 50%;
+            background-position: -150% 0;
           }
           100% {
-            background-position: 200% 50%;
+            background-position: 150% 0;
           }
         }
 
         .animate-shimmer {
-          background-size: 200% auto;
-          animation: shimmer 3s linear infinite;
+          animation: shimmer 4s ease-in-out infinite;
+          /* background-position starts automatically from keyframes */
+          background-size: 300% auto; /* Ensure big enough for animation */
         }
 
-        @keyframes gradient {
-          0% {
-            filter: brightness(1);
-            transform: translateY(0px);
+        @keyframes pulse {
+          0%, 100% {
+            text-shadow: 0 0 6px rgba(255, 215, 0, 0.2);
           }
           50% {
-            filter: brightness(1.2);
-            transform: translateY(-2px);
-          }
-          100% {
-            filter: brightness(1);
-            transform: translateY(0px);
+            text-shadow: 0 0 12px rgba(255, 215, 0, 0.5);
           }
         }
 
-        .animate-gradient {
-          animation: gradient 5s ease-in-out infinite;
+        .pulse-glow {
+          animation: pulse 4s ease-in-out infinite;
         }
       `}</style>
     </Link>
