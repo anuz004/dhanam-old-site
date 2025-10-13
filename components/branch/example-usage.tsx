@@ -547,7 +547,7 @@ export default function TamilNaduMapExample() {
       <div className="container mx-auto px-4">
         <div className="mt-24">
           <TamilNaduMapWithPins
-            mapImage="/images/branch/tamilnaduMap.png"
+            mapImage="https://res.cloudinary.com/dphxdgu4n/image/upload/v1/branch/tamilnaduMap"
             pins={tamilNaduDistricts}
           />
         </div>

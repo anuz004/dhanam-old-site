@@ -4,6 +4,15 @@ const nextConfig = {
   outputFileTracingRoot: process.cwd(),
   images: {
     unoptimized: false,
+    domains: ["res.cloudinary.com"],
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "res.cloudinary.com",
+        port: "",
+        pathname: "/**",
+      },
+    ],
   },
 };
 

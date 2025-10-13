@@ -1,6 +1,8 @@
 "use client";
 
 import Image from "next/image";
+import mapping from "../../lib/cloudinary-mapping.json";
+const cloudinaryMapping: Record<string, any> = mapping as any;
 import { useEffect, useRef, useState } from "react";
 
 interface LeaderCardProps {
@@ -82,22 +84,29 @@ function LeaderCard({ name, role, image, delay = 0 }: LeaderCardProps) {
 }
 
 export default function Leadership() {
-  // Image paths
-  const directorImage = "/images/BOD/Dr._CA.G._Gokul.png";
-  const ceoImage = "/images/BOD/Mr._Suren_S.png";
-  const cooImage = "/images/BOD/Mr._Gunasekaran_S.png";
-  const caoImage = "/images/BOD/Mr._Selvakumar_D.png";
-  const vpbSridharImage = "/images/BOD/Mr._Sridhar_MP.png";
-  const vpbGowthamImage = "/images/BOD/Mr._Gowtham_DS.png";
-  const vptPremImage = "/images/BOD/Mr._Prem_Karnan.png";
-  const avpSabarishniImage = "/images/BOD/Ms._Sabarishni_Krishnakumar.png";
-  const avpEashwarImage = "/images/BOD/MR._Eashwar_Ram_K.jpg";
-  const avpSarunImage = "/images/BOD/Mr._Sarun_Sanjay.png";
-  const selvarajImage = "/images/BOD/MR.selvaraj.jpeg";
-  const dirAviImage = "/images/BOD/Mr.Avinash Gopalakrishnan.jpeg";
-  const dirVenkatImage = "/images/BOD/Mr.Sankar_Venkataraman.jpeg";
-  const secsomaInage  = "/images/BOD/Mr.Somansundaram.jpeg";
-  const secsivasanImage = "/images/BOD/Mr.SivashanmughamP.png";
+
+
+  // Image paths (prefer Cloudinary secure URLs via mapping)
+  const directorImage = cloudinaryMapping["/images/BOD/Dr._CA.G._Gokul.png"]?.secure_url || "/images/BOD/Dr._CA.G._Gokul.png";
+  const ceoImage = cloudinaryMapping["/images/BOD/Mr._Suren_S.png"]?.secure_url || "/images/BOD/Mr._Suren_S.png";
+  const cooImage = cloudinaryMapping["/images/BOD/Mr._Gunasekaran_S.png"]?.secure_url || "/images/BOD/Mr._Gunasekaran_S.png";
+  const caoImage = cloudinaryMapping["/images/BOD/Mr._Selvakumar_D.png"]?.secure_url || "/images/BOD/Mr._Selvakumar_D.png";
+  const vpbSridharImage = cloudinaryMapping["/images/BOD/Mr._Sridhar_MP.png"]?.secure_url || "/images/BOD/Mr._Sridhar_MP.png";
+  const vpbGowthamImage = cloudinaryMapping["/images/BOD/Mr._Gowtham_DS.png"]?.secure_url || "/images/BOD/Mr._Gowtham_DS.png";
+  const vptPremImage = cloudinaryMapping["/images/BOD/Mr._Prem_Karnan.png"]?.secure_url || "/images/BOD/Mr._Prem_Karnan.png";
+  const avpSabarishniImage = cloudinaryMapping["/images/BOD/Ms._Sabarishni_Krishnakumar.png"]?.secure_url || "/images/BOD/Ms._Sabarishni_Krishnakumar.png";
+  const avpEashwarImage = cloudinaryMapping["/images/BOD/MR._Eashwar_Ram_K.jpg"]?.secure_url || "/images/BOD/MR._Eashwar_Ram_K.jpg";
+  const avpSarunImage = cloudinaryMapping["/images/BOD/Mr._Sarun_Sanjay.png"]?.secure_url || "/images/BOD/Mr._Sarun_Sanjay.png";
+  
+  const selvarajImage = cloudinaryMapping["/images/BOD/MR.selvaraj.jpeg"]?.secure_url || "/images/BOD/MR.selvaraj.jpeg";
+  const dirAviImage = cloudinaryMapping["/images/BOD/Mr.Avinash Gopalakrishnan.jpeg"]?.secure_url || "/images/BOD/Mr.Avinash Gopalakrishnan.jpeg";
+  const dirVenkatImage = cloudinaryMapping["/images/BOD/Mr.Sankar_Venkataraman.jpeg"]?.secure_url || "/images/BOD/Mr.Sankar_Venkataraman.jpeg";
+  const secsomaInage  = cloudinaryMapping["/images/BOD/Mr.Somansundaram.jpeg"]?.secure_url || "/images/BOD/Mr.Somansundaram.jpeg";
+  const secsivasanImage = cloudinaryMapping["/images/BOD/Mr.SivashanmughamP.png"]?.secure_url || "/images/BOD/Mr.SivashanmughamP.png";
+
+
+
+  
 
   const leadershipTeam = [
     { name: "Dr. CA.G. Gokul", role: "Director", image: directorImage },
