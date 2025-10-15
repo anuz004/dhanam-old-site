@@ -548,11 +548,7 @@ export default function TamilNaduMapExample() {
       <div className="container mx-auto px-4">
         <div className="mt-24">
           <TamilNaduMapWithPins
-<<<<<<< Updated upstream
             mapImage={cloudinaryMapping['/images/branch/tamilnadu-map.png']?.secure_url || "https://res.cloudinary.com/dphxdgu4n/image/upload/v1/branch/tamilnaduMap"}
-=======
-            mapImage="https://res.cloudinary.com/dphxdgu4n/image/upload/v1/branch/tamilnaduMap"
->>>>>>> Stashed changes
             pins={tamilNaduDistricts}
           />
         </div>

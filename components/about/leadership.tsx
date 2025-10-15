@@ -1,12 +1,8 @@
 "use client";
 
 import Image from "next/image";
-<<<<<<< Updated upstream
-import cloudinaryMapping from "../../lib/getCloudinaryMapping";
-=======
 import mapping from "../../lib/cloudinary-mapping.json";
 const cloudinaryMapping: Record<string, any> = mapping as any;
->>>>>>> Stashed changes
 import { useEffect, useRef, useState } from "react";
 
 interface LeaderCardProps {
@@ -88,11 +84,6 @@ function LeaderCard({ name, role, image, delay = 0 }: LeaderCardProps) {
 }
 
 export default function Leadership() {
-<<<<<<< Updated upstream
-
-
-=======
->>>>>>> Stashed changes
   // Image paths (prefer Cloudinary secure URLs via mapping)
   const directorImage = cloudinaryMapping["/images/BOD/Dr._CA.G._Gokul.png"]?.secure_url || "/images/BOD/Dr._CA.G._Gokul.png";
   const ceoImage = cloudinaryMapping["/images/BOD/Mr._Suren_S.png"]?.secure_url || "/images/BOD/Mr._Suren_S.png";
@@ -104,7 +95,6 @@ export default function Leadership() {
   const avpSabarishniImage = cloudinaryMapping["/images/BOD/Ms._Sabarishni_Krishnakumar.png"]?.secure_url || "/images/BOD/Ms._Sabarishni_Krishnakumar.png";
   const avpEashwarImage = cloudinaryMapping["/images/BOD/MR._Eashwar_Ram_K.jpg"]?.secure_url || "/images/BOD/MR._Eashwar_Ram_K.jpg";
   const avpSarunImage = cloudinaryMapping["/images/BOD/Mr._Sarun_Sanjay.png"]?.secure_url || "/images/BOD/Mr._Sarun_Sanjay.png";
-<<<<<<< Updated upstream
 
   const selvarajImage = cloudinaryMapping["/images/BOD/MR.selvaraj.jpeg"]?.secure_url || "/images/BOD/MR.selvaraj.jpeg";
   const dirAviImage = cloudinaryMapping["/images/BOD/Mr.Avinash Gopalakrishnan.jpeg"]?.secure_url || "/images/BOD/Mr.Avinash Gopalakrishnan.jpeg";
@@ -115,8 +105,6 @@ export default function Leadership() {
 
 
   
-=======
->>>>>>> Stashed changes
 
   const leadershipTeam = [
     { name: "Dr. CA.G. Gokul", role: "Director", image: directorImage },
