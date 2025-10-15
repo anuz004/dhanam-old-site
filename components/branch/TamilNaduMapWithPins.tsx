@@ -90,7 +90,7 @@ export default function TamilNaduMapWithPins({ mapImage, pins }: TamilNaduMapWit
 
     const checkMobile = () => {
       const mobile = window.innerWidth < 768;
-      console.log('🔄 Mobile detection change:', mobile, 'Screen width:', window.innerWidth);
+      //console.log('🔄 Mobile detection change:', mobile, 'Screen width:', window.innerWidth);
       setIsMobile(mobile);
       
       // Force re-render by updating animatedPins
@@ -195,19 +195,19 @@ export default function TamilNaduMapWithPins({ mapImage, pins }: TamilNaduMapWit
               const yPos = isMobile && pin.mobileY !== undefined ? pin.mobileY : pin.y;
               
               // Debug logging for Coimbatore
-              if (pin.id === 'coimbatore') {
-                console.log('🎯 Coimbatore pin rendering:', {
-                  mounted,
-                  isMobile,
-                  mobileX: pin.mobileX,
-                  mobileY: pin.mobileY,
-                  x: pin.x,
-                  y: pin.y,
-                  finalXPos: xPos,
-                  finalYPos: yPos,
-                  windowWidth: typeof window !== 'undefined' ? window.innerWidth : 'N/A'
-                });
-              }
+              // if (pin.id === 'coimbatore') {
+              //   console.log('🎯 Coimbatore pin rendering:', {
+              //     mounted,
+              //     isMobile,
+              //     mobileX: pin.mobileX,
+              //     mobileY: pin.mobileY,
+              //     x: pin.x,
+              //     y: pin.y,
+              //     finalXPos: xPos,
+              //     finalYPos: yPos,
+              //     windowWidth: typeof window !== 'undefined' ? window.innerWidth : 'N/A'
+              //   });
+              // }
               
               return (
                 <button

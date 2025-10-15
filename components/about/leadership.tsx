@@ -112,8 +112,8 @@ export default function Leadership() {
     { name: "Mr. Suren S", role: "Chief Executive Officer", image: ceoImage },
     { name: "Mr. Gunasekaran S", role: "Chief Operating Officer", image: cooImage },
     { name: "Mr. Selvakumar D", role: "Chief Administrative Officer", image: caoImage },
-    { name: "Avinash Gopalakrishnan", role: "Director" , image: dirAviImage },
-    { name: "Venkatraman Sankar", role: "Director", image: dirVenkatImage },
+    { name: "Mr. Avinash Gopalakrishnan", role: "Director" , image: dirAviImage },
+    { name: "Mr. Venkatraman Sankar", role: "Director", image: dirVenkatImage },
   ];
 
   const coreLeadershipTeam = [
@@ -128,7 +128,7 @@ export default function Leadership() {
   ];
 
   const companySecratory = [
-    { name: "Mr. Somansundaram", role: "Company Secretary" , image: secsomaInage },
+    { name: "Mr. Somasundaram G", role: "Company Secretary" , image: secsomaInage },
     { name: "Mr. Sivashanmugham P", role: "Chief Advisor", image: secsivasanImage },
     
   ];
