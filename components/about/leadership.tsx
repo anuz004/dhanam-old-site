@@ -8,11 +8,12 @@ import { useEffect, useRef, useState } from "react";
 interface LeaderCardProps {
   readonly name: string;
   readonly role: string;
+  readonly degree?: string;
   readonly image?: string;
   readonly delay?: number;
 }
 
-function LeaderCard({ name, role, image, delay = 0 }: LeaderCardProps) {
+function LeaderCard({ name, role, degree, image, delay = 0 }: LeaderCardProps) {
   const [isVisible, setIsVisible] = useState(false);
   const cardRef = useRef<HTMLDivElement>(null);
 
@@ -77,6 +78,9 @@ function LeaderCard({ name, role, image, delay = 0 }: LeaderCardProps) {
       {/* Text Section */}
       <div className="flex-1 flex flex-col justify-center text-center p-6">
         <h3 className="text-xl font-bold text-[#0A1C36] mb-2">{name}</h3>
+        {degree && (
+          <p className="text-sm text-[#E9AD2C] font-semibold mb-2">{degree}</p>
+        )}
         <p className="text-[#4A4A4A]">{role}</p>
       </div>
     </div>
@@ -107,28 +111,28 @@ export default function Leadership() {
   
 
   const leadershipTeam = [
-    { name: "Dr. CA.G. Gokul", role: "Director", image: directorImage },
-    { name: "Mr. Suren S", role: "Chief Executive Officer", image: ceoImage },
-    { name: "Mr. Gunasekaran S", role: "Chief Operating Officer", image: cooImage },
-    { name: "Mr. Selvakumar D", role: "Chief Administrative Officer", image: caoImage },
-    { name: "Mr. Avinash Gopalakrishnan", role: "Director" , image: dirAviImage },
-    { name: "Mr. Venkatraman Sankar", role: "Director", image: dirVenkatImage },
+    { name: "Dr. CA.G. Gokul", role: "Director", degree: "M.COM, FCA, CS, Phd.", image: directorImage },
+    { name: "Mr. Suren S", role: "Chief Executive Officer", degree: "B.E.", image: ceoImage },
+    { name: "Mr. Gunasekaran S", role: "Chief Operating Officer", degree: "DEE", image: cooImage },
+    { name: "Mr. Selvakumar D", role: "Chief Administrative Officer", degree: "M.A", image: caoImage },
+    { name: "Mr. Avinash Gopalakrishnan", role: "Director", degree: "MBA", image: dirAviImage },
+    { name: "Mr. Venkatraman Sankar", role: "Director", degree: "B.Sc., FCA", image: dirVenkatImage },
   ];
 
   const coreLeadershipTeam = [
-    { name: "Mr. Sridhar M P", role: "Vice President Business", image: vpbSridharImage },
-    { name: "Mr. Gowtham D S", role: "Vice President Business", image: vpbGowthamImage },
-    { name: "Mr. Selvaraj", role: "Vice President Business" , image: selvarajImage },
-    { name: "Mr. Prem Karnan", role: "Vice President Technology", image: vptPremImage },
-    { name: "Mr. Eashwar Ram K", role: "Associate Vice President", image: avpEashwarImage },
-    { name: "Ms. Sabarishni Krishnakumar", role: "Associate Vice President", image: avpSabarishniImage },
-    { name: "Mr. Sarun Sanjay", role: "Associate Vice President", image: avpSarunImage },
+    { name: "Mr. Sridhar M P", role: "Vice President Business", degree: "B.E., M.Tech", image: vpbSridharImage },
+    { name: "Mr. Gowtham D S", role: "Vice President Business", degree: "B.B.A., L.L.B.", image: vpbGowthamImage },
+    { name: "Mr. Selvaraj", role: "Vice President Business" ,degree: undefined, image: selvarajImage },
+    { name: "Mr. Prem Karnan", role: "Vice President Technology", degree: "B.E.", image: vptPremImage },
+    { name: "Mr. Eashwar Ram K", role: "Associate Vice President", degree: "B.Tech", image: avpEashwarImage },
+    { name: "Ms. Sabarishni Krishnakumar", role: "Associate Vice President", degree: "B.E.", image: avpSabarishniImage },
+    { name: "Mr. Sarun Sanjay", role: "Associate Vice President", degree: "B.C.A.", image: avpSarunImage },
     
   ];
 
   const companySecratory = [
-    { name: "Mr. Somasundaram G", role: "Company Secretary" , image: secsomaInage },
-    { name: "Mr. Sivashanmugham P", role: "Chief Advisor", image: secsivasanImage },
+    { name: "Mr. Somasundaram G", role: "Company Secretary", degree: undefined, image: secsomaInage },
+    { name: "Mr. Sivashanmugham P", role: "Chief Advisor", degree: undefined, image: secsivasanImage },
     
   ];
 
@@ -204,6 +208,7 @@ export default function Leadership() {
                 key={leader.name}
                 name={leader.name}
                 role={leader.role}
+                degree={leader.degree}
                 image={leader.image}
                 delay={index * 100}
               />
@@ -232,6 +237,7 @@ export default function Leadership() {
         <LeaderCard
           name={leader.name}
           role={leader.role}
+          degree={leader.degree}
           image={leader.image}
           delay={index * 100}
         />
@@ -257,6 +263,7 @@ export default function Leadership() {
                 <LeaderCard
                   name={leader.name}
                   role={leader.role}
+                  degree={leader.degree}
                   image={leader.image}
                   delay={index * 150}
                 />

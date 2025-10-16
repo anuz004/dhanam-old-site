@@ -11,37 +11,15 @@ export default function Logo() {
       aria-label="Dhanam Finance"
     >
       {/* Logo Icon */}
-      <div
-        className="relative flex items-center justify-center rounded-full shadow-lg"
-        style={{
-          padding: "4px",
-          background: "linear-gradient(180deg, #FFFFFF, #FBF9F6)",
-        }}
-      >
-        {/* subtle decorative glow behind the white border */}
-        <div
-          aria-hidden
-          className="absolute -z-10 rounded-full"
-          style={{
-            width: "72px",
-            height: "72px",
-            background: "rgba(216,86,34,0.12)",
-            top: "-12px",
-            left: "12px",
-            filter: "blur(18px)",
-          }}
-        />
-
-        <Image
-          src="/images/logoonly-notext.jpeg"
-          alt="Dhanam Finance Logo"
-          width={48}
-          height={48}
-          className="rounded-full object-cover transition-transform duration-500 group-hover:rotate-6 sm:w-16 sm:h-16 w-12 h-12"
-          style={{ background: "transparent" }}
-          priority
-        />
-      </div>
+      <Image
+        src="/images/logoonly-notext.jpeg"
+        alt="Dhanam Finance Logo"
+        width={64}
+        height={64}
+        className="object-contain w-12 h-12 sm:w-16 sm:h-16 transition-transform duration-300 group-hover:scale-105"
+        priority
+        quality={100}
+      />
 
       {/* Logo Text */}
       <div className="flex flex-col">
@@ -61,23 +39,23 @@ export default function Logo() {
           background-clip: text;
           -webkit-background-clip: text;
           color: transparent;
-          animation: shimmer 4s ease-in-out infinite;
+          animation: shimmer 8s ease-in-out infinite;
           text-shadow: 0 0 6px rgba(255, 215, 0, 0.3);
           display: inline-block;
         }
 
         @media (min-width: 640px) {
           .logo-text {
-            font-size: 1.875rem; /* text-3xl on sm+ screens */
+        font-size: 1.875rem; /* text-3xl on sm+ screens */
           }
         }
 
         @keyframes shimmer {
           0% {
-            background-position: 0% 50%;
+        background-position: 0% 50%;
           }
           100% {
-            background-position: 200% 50%;
+        background-position: 200% 50%;
           }
         }
       `}</style>

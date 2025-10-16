@@ -10,7 +10,7 @@ export default function About() {
     <>
       <section className="relative overflow-hidden">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
-          <div className="pt-20 pb-16 md:pt-28 md:pb-24">
+          <div className="pt-29 pb-16 md:pt-28 md:pb-24">
             
             {/* Hero Section */}
             <Hero />

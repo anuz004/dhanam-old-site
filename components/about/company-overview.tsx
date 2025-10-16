@@ -171,7 +171,7 @@ export default function CompanyOverview() {
                   We began our journey with a simple mission: <strong className="text-[#0A1C36]">empowering women through community-based group loans</strong>. These grassroots efforts helped families take their first steps toward financial independence and showed us the transformative power of accessible credit.
                 </p>
                 <p>
-                  As an established <strong className="text-[#0A1C36]">NBFC with RBI certification</strong>, we have been serving customers across 37 branches in Tamil Nadu for over 15 years. Our growth reflects our commitment to transparency, competitive rates, and customer-first service.
+                  As an established <strong className="text-[#0A1C36]">NBFC with RBI certification</strong>, we have been serving customers across 37 branches in Tamil Nadu for over 10 years. Our growth reflects our commitment to transparency, competitive rates, and customer-first service.
                 </p>
                 <div className="bg-gradient-to-r from-[#E9AD2C]/10 to-[#0A1C36]/10 p-6 rounded-2xl border border-[#E9AD2C]/20">
                   <p className="text-[#0A1C36] font-semibold text-xl">
