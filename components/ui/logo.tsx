@@ -7,7 +7,7 @@ export default function Logo() {
   return (
     <Link
       href="/"
-      className="inline-flex items-center gap-2 sm:gap-3 group transition-transform duration-500 hover:scale-105 flex-wrap"
+      className="inline-flex items-center gap-1 sm:gap-2 lg:gap-3 group transition-transform duration-500 hover:scale-105 shrink-0"
       aria-label="Dhanam Finance"
     >
       {/* Logo Icon */}
@@ -16,22 +16,20 @@ export default function Logo() {
         alt="Dhanam Finance Logo"
         width={64}
         height={64}
-        className="object-contain w-12 h-12 sm:w-16 sm:h-16 transition-transform duration-300 group-hover:scale-105"
+        className="object-contain w-8 h-8 sm:w-12 sm:h-12 lg:w-16 lg:h-16 transition-transform duration-300 group-hover:scale-105 shrink-0"
         priority
         quality={100}
       />
 
       {/* Logo Text */}
-      <div className="flex flex-col">
-        <span className="logo-text">DHANAM</span>
-      </div>
+      <span className="logo-text shrink-0">DHANAM</span>
 
       {/* Responsive styles and animation */}
       <style jsx>{`
         .logo-text {
           font-family: Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
           font-weight: 800;
-          font-size: 1.25rem; /* Base font for small screens */
+          font-size: 0.875rem; /* Smaller base font for tight screens */
           text-transform: uppercase;
           letter-spacing: 0.1em;
           background: linear-gradient(to right, #1E3A8A, #FFD700, #1E3A8A);
@@ -42,11 +40,18 @@ export default function Logo() {
           animation: shimmer 8s ease-in-out infinite;
           text-shadow: 0 0 6px rgba(255, 215, 0, 0.3);
           display: inline-block;
+          white-space: nowrap;
         }
 
         @media (min-width: 640px) {
           .logo-text {
-        font-size: 1.875rem; /* text-3xl on sm+ screens */
+            font-size: 1.125rem; /* text-lg on sm+ screens */
+          }
+        }
+
+        @media (min-width: 1024px) {
+          .logo-text {
+            font-size: 1.5rem; /* text-2xl on lg+ screens */
           }
         }
 

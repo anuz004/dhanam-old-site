@@ -36,21 +36,23 @@ const tamilNaduDistricts = [
       { name: "Kinathukadavu", description: "Known for its proximity to the Western Ghats and natural beauty." }
     ]
   },
-  // {
-  //   id: "madurai",
-  //   x: 45,
-  //   y: 58,
-  //   districtName: "Madurai",
-  //   details: "Temple city, famous for the iconic Meenakshi Amman Temple and a major cultural hub.",
-  //   subLocations: [
-  //     { name: "Ganapathy", description: "Major residential and commercial area; known for educational institutions and IT companies." },
-  //     { name: "Thondamuthur", description: "Industrial suburb; home to many textile mills and manufacturing units." },
-  //     { name: "Annur", description: "Agricultural town; known for its scenic beauty and traditional farming." },
-  //     { name: "Palladam", description: "Historic town; famous for its handloom weaving and textile industry." },
-  //     { name: "Kinathukadavu", description: "Known for its proximity to the Western Ghats and natural beauty." }
-  //   ]
-  // },
-  // {
+  {
+    id: "madurai",
+    x: 45,
+    y: 58,
+    mobileX: 43,
+    mobileY: 56,
+    districtName: "Madurai",
+    details: "Temple city, famous for the iconic Meenakshi Amman Temple and a major cultural hub.",
+    subLocations: [
+      { name: "Ganapathy", description: "Major residential and commercial area; known for educational institutions and IT companies." },
+      { name: "Thondamuthur", description: "Industrial suburb; home to many textile mills and manufacturing units." },
+      { name: "Annur", description: "Agricultural town; known for its scenic beauty and traditional farming." },
+      { name: "Palladam", description: "Historic town; famous for its handloom weaving and textile industry." },
+      { name: "Kinathukadavu", description: "Known for its proximity to the Western Ghats and natural beauty." }
+    ]
+  },
+  // {    
   //   id: "salem",
   //   x: 45,
   //   y: 32,

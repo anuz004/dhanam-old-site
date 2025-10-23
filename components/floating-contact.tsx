@@ -101,9 +101,7 @@ export default function FloatingContact() {
       {/* Main Toggle Button */}
       <button
         onClick={() => setIsExpanded(!isExpanded)}
-        className={`relative flex items-center justify-center w-16 h-16 bg-[#0A1C36] hover:bg-[#1a2a46] text-[#F8F6F4] rounded-full shadow-lg transition-all duration-300 hover:shadow-xl hover:scale-105 ${
-          isExpanded ? "rotate-45" : ""
-        } group`}
+        className="relative flex items-center justify-center w-16 h-16 bg-[#0A1C36] hover:bg-[#1a2a46] text-[#F8F6F4] rounded-full shadow-lg transition-all duration-300 hover:shadow-xl hover:scale-105 group"
         aria-label="Contact Options"
       >
         {/* Pulse Animation */}
@@ -120,10 +118,10 @@ export default function FloatingContact() {
         ) : (
           <svg
             viewBox="0 0 24 24"
-            className="w-8 h-8 fill-current relative z-10"
+            className="w-8 h-8 fill-[#E9AD2C] relative z-10"
             xmlns="http://www.w3.org/2000/svg"
           >
-            <path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57-.35-.11-.74-.03-1.02.24l-2.2 2.2c-2.83-1.44-5.15-3.75-6.59-6.59l2.2-2.2c.27-.28.35-.67.24-1.02C8.7 6.45 8.5 5.25 8.5 4c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1z"/>
+            <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
           </svg>
         )}
         

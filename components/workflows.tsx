@@ -157,12 +157,13 @@ export default function Workflows() {
                   <div className="mb-3">
                     <span className="btn-sm relative rounded-full bg-[#E9AD2C]/20 border border-[#E9AD2C]/40 px-2.5 py-0.5 text-xs font-semibold hover:bg-[#E9AD2C]/30 transition-colors">
                       <span className="bg-[linear-gradient(to_left,#E9AD2C,#0A1C36)] bg-clip-text text-transparent">
-                        Investments (NCD)
+                        Hybrid Loan (Gold + Property)
                       </span>
                     </span>
                   </div>
                   <p className="text-[#4A4A4A] leading-relaxed">
-                    Secure your future with our Non-Convertible Debentures, offering stable returns and a reliable way to grow your wealth.
+                    Combine the strength of your property and gold assets to unlock higher loan eligibility.
+If your property value doesn’t fully cover your requirement, your gold can be pledged to bridge the gap, ensuring you get the amount you need with flexible repayment options and quick processing.
                   </p>
                 </div>
               </div>

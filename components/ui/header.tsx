@@ -60,46 +60,76 @@ export default function Header() {
         </div>
 
         {/* ✅ Center Navigation */}
-  <nav className="hidden md:flex flex-1 basis-0 justify-center">
-          <ul className="flex items-center gap-10">
+  <nav className="hidden lg:flex flex-1 basis-0 justify-center">
+          <ul className="flex items-center gap-4 xl:gap-6 2xl:gap-8">
+            {/* Primary Navigation Items */}
             {[
               { name: "Home", href: "/" },
               { name: "About Us", href: "/about" },
               { name: "Policy", href: "/policy" },
-              // { name: "Investors", href: "/investors" },
-              {name: "Our Branches", href: "/branch"}
+              { name: "Our Branches", href: "/branch" }
             ].map((link) => (
               <li key={link.name} className="relative group">
                 <Link
                   href={link.href}
-                  className="text-[#1a1a1a] text-lg font-medium tracking-wide transition-all duration-300 group-hover:text-[#D85622]"
+                  className="text-[#1a1a1a] text-sm xl:text-base 2xl:text-lg font-medium tracking-wide transition-all duration-300 group-hover:text-[#D85622] whitespace-nowrap px-2 py-1"
                 >
                   {link.name}
                 </Link>
                 <span className="absolute left-0 bottom-0 h-[2px] w-0 bg-[#D85622] rounded-full transition-all duration-300 group-hover:w-full"></span>
               </li>
             ))}
+            
+            {/* More Menu Dropdown */}
+            <li className="relative group">
+              <button className="text-[#1a1a1a] text-sm xl:text-base 2xl:text-lg font-medium tracking-wide transition-all duration-300 group-hover:text-[#D85622] whitespace-nowrap px-2 py-1 flex items-center gap-1">
+                More
+                <svg className="w-4 h-4 transition-transform duration-300 group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              
+              {/* Dropdown Menu */}
+              <div className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-48 bg-white/95 backdrop-blur-xl rounded-xl shadow-xl border border-white/50 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0 z-50">
+                <div className="py-2">
+                  {[
+                    { name: "Investors", href: "/investors" },
+                    { name: "Careers", href: "/careers" },
+                    { name: "Media", href: "/media" },
+                    { name: "Support", href: "/support" }
+                  ].map((link) => (
+                    <Link
+                      key={link.name}
+                      href={link.href}
+                      className="block px-4 py-2 text-[#1a1a1a] hover:text-[#D85622] hover:bg-[#D85622]/10 transition-all duration-200 text-sm font-medium"
+                    >
+                      {link.name}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            </li>
           </ul>
         </nav>
 
         {/* ✅ Right Side Buttons */}
-  <div className="hidden md:flex flex-1 basis-0 justify-end gap-4">
+  <div className="hidden lg:flex flex-1 basis-0 justify-end gap-2 xl:gap-4">
           <Link
             href="/signin"
-            className="text-[#1a1a1a] font-medium px-4 py-2 rounded-lg hover:text-[#D85622] transition-colors duration-200"
+            className="text-[#1a1a1a] font-medium px-2 lg:px-4 py-2 rounded-lg hover:text-[#D85622] transition-colors duration-200 text-sm lg:text-base"
           >
             Sign In
           </Link>
           <Link
             href="/signup"
-            className="bg-[#D85622] text-white px-5 py-2 rounded-full font-semibold shadow-[0_4px_14px_rgba(216,86,34,0.4)] hover:shadow-[0_6px_20px_rgba(216,86,34,0.5)] transition-all duration-300 hover:scale-[1.03]"
+            className="bg-[#D85622] text-white px-3 lg:px-5 py-2 rounded-full font-semibold shadow-[0_4px_14px_rgba(216,86,34,0.4)] hover:shadow-[0_6px_20px_rgba(216,86,34,0.5)] transition-all duration-300 hover:scale-[1.03] text-sm lg:text-base whitespace-nowrap"
           >
             Register
           </Link>
         </div>
 
         {/* ✅ Mobile Toggle */}
-        <div className="flex md:hidden">
+        <div className="flex lg:hidden">
           <button
             onClick={() => setMobileNavOpen(!mobileNavOpen)}
             className="p-2 rounded-lg text-[#1a1a1a] hover:text-[#D85622] transition-colors duration-200"
@@ -124,31 +154,68 @@ export default function Header() {
 
       {/* ✅ Mobile Menu */}
       <div
-        className={`md:hidden overflow-hidden transition-all duration-500 ease-in-out mt-2 rounded-3xl ${
+        className={`lg:hidden overflow-hidden transition-all duration-500 ease-in-out mt-2 rounded-3xl ${
           mobileNavOpen
             ? "max-h-96 opacity-100 translate-y-0"
             : "max-h-0 opacity-0 -translate-y-4"
         }`}
       >
-        <div className="bg-white/90 backdrop-blur-xl shadow-xl p-4 space-y-3 border border-white/40">
-          {[
-            { name: "Home", href: "/" },
-            { name: "About Us", href: "/about" },
-            { name: "Policy", href: "/policy" },
-            // { name: "Investors", href: "/investors" },
-            { name: "Our Branches", href: "/branch" },
-            { name: "Sign In", href: "/signin" },
-            { name: "Register", href: "/signup" },
-          ].map((link) => (
+        <div className="bg-white/90 backdrop-blur-xl shadow-xl p-4 space-y-2 border border-white/40">
+          {/* Main Navigation */}
+          <div className="space-y-2 pb-3 border-b border-gray-200/50">
+            {[
+              { name: "Home", href: "/" },
+              { name: "About Us", href: "/about" },
+              { name: "Policy", href: "/policy" },
+              { name: "Our Branches", href: "/branch" },
+            ].map((link) => (
+              <Link
+                key={link.name}
+                href={link.href}
+                className="block text-center text-[#1a1a1a] font-medium py-2 rounded-lg hover:bg-[#D85622]/10 transition-all"
+                onClick={() => setMobileNavOpen(false)}
+              >
+                {link.name}
+              </Link>
+            ))}
+          </div>
+          
+          {/* Secondary Navigation */}
+          <div className="space-y-2 py-2 border-b border-gray-200/50">
+            {[
+              { name: "Investors", href: "/investors" },
+              { name: "Careers", href: "/careers" },
+              { name: "Media", href: "/media" },
+              { name: "Support", href: "/support" }
+            ].map((link) => (
+              <Link
+                key={link.name}
+                href={link.href}
+                className="block text-center text-[#4A4A4A] font-medium py-2 rounded-lg hover:bg-[#D85622]/10 transition-all text-sm"
+                onClick={() => setMobileNavOpen(false)}
+              >
+                {link.name}
+              </Link>
+            ))}
+          </div>
+          
+          {/* Auth Links */}
+          <div className="space-y-2 pt-2">
             <Link
-              key={link.name}
-              href={link.href}
+              href="/signin"
               className="block text-center text-[#1a1a1a] font-medium py-2 rounded-lg hover:bg-[#D85622]/10 transition-all"
               onClick={() => setMobileNavOpen(false)}
             >
-              {link.name}
+              Sign In
             </Link>
-          ))}
+            <Link
+              href="/signup"
+              className="block text-center bg-[#D85622] text-white font-semibold py-2 rounded-lg hover:bg-[#D85622]/90 transition-all"
+              onClick={() => setMobileNavOpen(false)}
+            >
+              Register
+            </Link>
+          </div>
         </div>
       </div>
     </header>

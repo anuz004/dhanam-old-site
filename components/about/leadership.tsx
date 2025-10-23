@@ -120,19 +120,19 @@ export default function Leadership() {
   ];
 
   const coreLeadershipTeam = [
-    { name: "Mr. Sridhar M P", role: "Vice President Business", degree: "B.E., M.Tech", image: vpbSridharImage },
-    { name: "Mr. Gowtham D S", role: "Vice President Business", degree: "B.B.A., L.L.B.", image: vpbGowthamImage },
-    { name: "Mr. Selvaraj", role: "Vice President Business" ,degree: undefined, image: selvarajImage },
+    { name: "Mr. Sridhar M P", role: "Vice President Gold Loans", degree: "M.Tech", image: vpbSridharImage },
+    { name: "Mr. Gowtham D S", role: "Vice President Property Loans", degree: "B.B.A., L.L.B.", image: vpbGowthamImage },
+    { name: "Mr. Selvaraj", role: "Vice President Operations" ,degree: undefined, image: selvarajImage },
     { name: "Mr. Prem Karnan", role: "Vice President Technology", degree: "B.E.", image: vptPremImage },
-    { name: "Mr. Eashwar Ram K", role: "Associate Vice President", degree: "B.Tech", image: avpEashwarImage },
-    { name: "Ms. Sabarishni Krishnakumar", role: "Associate Vice President", degree: "B.E.", image: avpSabarishniImage },
-    { name: "Mr. Sarun Sanjay", role: "Associate Vice President", degree: "B.C.A.", image: avpSarunImage },
+    { name: "Mr. Eashwar Ram K", role: "Associate Vice President Technology", degree: "B.Tech", image: avpEashwarImage },
+    { name: "Ms. Sabarishni Krishnakumar", role: "Associate Vice President Property Loans", degree: "B.E.", image: avpSabarishniImage },
+    { name: "Mr. Sarun Sanjay", role: "Associate Vice President Gold Loans", degree: "B.C.A.", image: avpSarunImage },
     
   ];
 
   const companySecratory = [
-    { name: "Mr. Somasundaram G", role: "Company Secretary", degree: undefined, image: secsomaInage },
-    { name: "Mr. Sivashanmugham P", role: "Chief Advisor", degree: undefined, image: secsivasanImage },
+    { name: "Mr. Somasundaram G", role: "Company Secretary", degree: "B.Com, LLB, FCS", image: secsomaInage },
+    { name: "Mr. Sivashanmugham P", role: "Chief Advisor", degree:" M. B. A", image: secsivasanImage },
     
   ];
 
