@@ -122,7 +122,7 @@ export default function Leadership() {
   const coreLeadershipTeam = [
     { name: "Mr. Sridhar M P", role: "Vice President Gold Loans", degree: "M.Tech", image: vpbSridharImage },
     { name: "Mr. Gowtham D S", role: "Vice President Property Loans", degree: "B.B.A., L.L.B.", image: vpbGowthamImage },
-    { name: "Mr. Selvaraj", role: "Vice President Operations" ,degree: undefined, image: selvarajImage },
+    { name: "Mr. Selvaraj", role: "Vice President Operations" ,degree: "M.B.A", image: selvarajImage },
     { name: "Mr. Prem Karnan", role: "Vice President Technology", degree: "B.E.", image: vptPremImage },
     { name: "Mr. Eashwar Ram K", role: "Associate Vice President Technology", degree: "B.Tech", image: avpEashwarImage },
     { name: "Ms. Sabarishni Krishnakumar", role: "Associate Vice President Property Loans", degree: "B.E.", image: avpSabarishniImage },

@@ -183,10 +183,7 @@ export default function Header() {
           {/* Secondary Navigation */}
           <div className="space-y-2 py-2 border-b border-gray-200/50">
             {[
-              { name: "Investors", href: "/investors" },
-              { name: "Careers", href: "/careers" },
-              { name: "Media", href: "/media" },
-              { name: "Support", href: "/support" }
+              { name: "Investors", href: "/investors" }
             ].map((link) => (
               <Link
                 key={link.name}
