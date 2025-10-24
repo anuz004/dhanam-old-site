@@ -1,0 +1,10 @@
+export { default as HeroSection } from './HeroSection';
+export { default as AboutSection } from './AboutSection';
+export { default as NCDDetailsSection } from './NCDDetailsSection';
+export { default as WhyInvestSection } from './WhyInvestSection';
+export { default as FinancialHighlightsSection } from './FinancialHighlightsSection';
+export { default as StrategicOutlookSection } from './StrategicOutlookSection';
+export { default as MilestonesSection } from './MilestonesSection';
+export { default as InvestorResourcesSection } from './InvestorResourcesSection';
+export { default as RiskDisclosureSection } from './RiskDisclosureSection';
+export { default as ContactSection } from './ContactSection';

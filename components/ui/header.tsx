@@ -94,9 +94,9 @@ export default function Header() {
                 <div className="py-2">
                   {[
                     { name: "Investors", href: "/investors" },
-                    { name: "Careers", href: "/careers" },
-                    { name: "Media", href: "/media" },
-                    { name: "Support", href: "/support" }
+                    // { name: "Careers", href: "/careers" },
+                    // { name: "Media", href: "/media" },
+                    // { name: "Support", href: "/support" }
                   ].map((link) => (
                     <Link
                       key={link.name}
