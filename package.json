@@ -6,7 +6,8 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "export": "next export"
   },
   "dependencies": {
     "@headlessui/react": "^2.2.0",
@@ -17,7 +18,7 @@
     "@types/react-dom": "19.0.3",
     "aos": "3.0.0-beta.6",
     "cloudinary": "^2.7.0",
-    "next": "15.1.6",
+    "next": "^15.5.12",
     "react": "19.0.0",
     "react-dom": "19.0.0",
     "sharp": "^0.34.4",

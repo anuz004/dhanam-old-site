@@ -3,7 +3,7 @@ const nextConfig = {
   output: 'standalone',
   outputFileTracingRoot: process.cwd(),
   images: {
-    unoptimized: false,
+    unoptimized: true,
     domains: ["res.cloudinary.com"],
     remotePatterns: [
       {
